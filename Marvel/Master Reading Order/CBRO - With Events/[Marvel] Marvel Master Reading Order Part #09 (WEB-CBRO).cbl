@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <ReadingList xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 <Name>[Marvel] Marvel Master Reading Order Part #09 (WEB-CBRO)</Name>
 <NumIssues>1459</NumIssues>
@@ -366,22 +366,22 @@
 <Book Series="Hulk" Number="12" Volume="2008" Year="2009">
 <Database Name="cv" Series="20291" Issue="157780" />
 </Book>
-<Book Series="Captain America" Number="43" Volume="2004" Year="2008">
+<Book Series="Captain America" Number="43" Volume="2005" Year="2008">
 <Database Name="cv" Series="11499" Issue="140845" />
 </Book>
-<Book Series="Captain America" Number="44" Volume="2004" Year="2009">
+<Book Series="Captain America" Number="44" Volume="2005" Year="2009">
 <Database Name="cv" Series="11499" Issue="143155" />
 </Book>
-<Book Series="Captain America" Number="45" Volume="2004" Year="2009">
+<Book Series="Captain America" Number="45" Volume="2005" Year="2009">
 <Database Name="cv" Series="11499" Issue="149286" />
 </Book>
-<Book Series="Captain America" Number="46" Volume="2004" Year="2009">
+<Book Series="Captain America" Number="46" Volume="2005" Year="2009">
 <Database Name="cv" Series="11499" Issue="150591" />
 </Book>
-<Book Series="Captain America" Number="47" Volume="2004" Year="2009">
+<Book Series="Captain America" Number="47" Volume="2005" Year="2009">
 <Database Name="cv" Series="11499" Issue="152714" />
 </Book>
-<Book Series="Captain America" Number="48" Volume="2004" Year="2009">
+<Book Series="Captain America" Number="48" Volume="2005" Year="2009">
 <Database Name="cv" Series="11499" Issue="153957" />
 </Book>
 <Book Series="Deadpool: Suicide Kings" Number="1" Volume="2009" Year="2009">
@@ -567,7 +567,7 @@
 <Book Series="Secret Invasion: Dark Reign" Number="1" Volume="2009" Year="2009">
 <Database Name="cv" Series="24578" Issue="145449" />
 </Book>
-<Book Series="New Avengers" Number="48" Volume="2004" Year="2009">
+<Book Series="New Avengers" Number="48" Volume="2005" Year="2009">
 <Database Name="cv" Series="11497" Issue="148641" />
 </Book>
 <Book Series="Invincible Iron Man" Number="8" Volume="2008" Year="2009">
@@ -597,7 +597,7 @@
 <Book Series="Secret Invasion: Requiem" Number="1" Volume="2009" Year="2009">
 <Database Name="cv" Series="25190" Issue="148634" />
 </Book>
-<Book Series="New Avengers" Number="49" Volume="2004" Year="2009">
+<Book Series="New Avengers" Number="49" Volume="2005" Year="2009">
 <Database Name="cv" Series="11497" Issue="150658" />
 </Book>
 <Book Series="Dark Reign Files" Number="1" Volume="2009" Year="2009">
@@ -606,7 +606,7 @@
 <Book Series="Dark Avengers" Number="1" Volume="2009" Year="2009">
 <Database Name="cv" Series="25512" Issue="150495" />
 </Book>
-<Book Series="New Avengers" Number="50" Volume="2004" Year="2009">
+<Book Series="New Avengers" Number="50" Volume="2005" Year="2009">
 <Database Name="cv" Series="11497" Issue="152604" />
 </Book>
 <Book Series="Avengers: The Initiative" Number="25" Volume="2007" Year="2009">
@@ -798,10 +798,10 @@
 <Book Series="Spider-Woman" Number="7" Volume="2009" Year="2010">
 <Database Name="cv" Series="28083" Issue="200993" />
 </Book>
-<Book Series="Captain America" Number="49" Volume="2004" Year="2009">
+<Book Series="Captain America" Number="49" Volume="2005" Year="2009">
 <Database Name="cv" Series="11499" Issue="155509" />
 </Book>
-<Book Series="Captain America" Number="50" Volume="2004" Year="2009">
+<Book Series="Captain America" Number="50" Volume="2005" Year="2009">
 <Database Name="cv" Series="11499" Issue="157737" />
 </Book>
 <Book Series="Dark Reign: New Nation" Number="1" Volume="2009" Year="2009">
@@ -1050,7 +1050,7 @@
 <Book Series="The Mighty Avengers" Number="26" Volume="2007" Year="2009">
 <Database Name="cv" Series="18239" Issue="160410" />
 </Book>
-<Book Series="Captain America" Number="600" Volume="2004" Year="2009">
+<Book Series="Captain America" Number="600" Volume="2005" Year="2009">
 <Database Name="cv" Series="11499" Issue="160412" />
 </Book>
 <Book Series="The Amazing Spider-Man" Number="595" Volume="1963" Year="2009">
@@ -1188,34 +1188,34 @@
 <Book Series="The Mighty Avengers" Number="33" Volume="2007" Year="2010">
 <Database Name="cv" Series="18239" Issue="193353" />
 </Book>
-<Book Series="New Avengers" Number="51" Volume="2004" Year="2009">
+<Book Series="New Avengers" Number="51" Volume="2005" Year="2009">
 <Database Name="cv" Series="11497" Issue="153967" />
 </Book>
-<Book Series="New Avengers" Number="52" Volume="2004" Year="2009">
+<Book Series="New Avengers" Number="52" Volume="2005" Year="2009">
 <Database Name="cv" Series="11497" Issue="155737" />
 </Book>
-<Book Series="New Avengers" Number="53" Volume="2004" Year="2009">
+<Book Series="New Avengers" Number="53" Volume="2005" Year="2009">
 <Database Name="cv" Series="11497" Issue="158700" />
 </Book>
-<Book Series="New Avengers" Number="54" Volume="2004" Year="2009">
+<Book Series="New Avengers" Number="54" Volume="2005" Year="2009">
 <Database Name="cv" Series="11497" Issue="161824" />
 </Book>
-<Book Series="New Avengers" Number="55" Volume="2004" Year="2009">
+<Book Series="New Avengers" Number="55" Volume="2005" Year="2009">
 <Database Name="cv" Series="11497" Issue="165577" />
 </Book>
-<Book Series="New Avengers" Number="56" Volume="2004" Year="2009">
+<Book Series="New Avengers" Number="56" Volume="2005" Year="2009">
 <Database Name="cv" Series="11497" Issue="168307" />
 </Book>
-<Book Series="New Avengers" Number="57" Volume="2004" Year="2009">
+<Book Series="New Avengers" Number="57" Volume="2005" Year="2009">
 <Database Name="cv" Series="11497" Issue="172381" />
 </Book>
-<Book Series="New Avengers" Number="58" Volume="2004" Year="2009">
+<Book Series="New Avengers" Number="58" Volume="2005" Year="2009">
 <Database Name="cv" Series="11497" Issue="179033" />
 </Book>
-<Book Series="New Avengers" Number="59" Volume="2004" Year="2010">
+<Book Series="New Avengers" Number="59" Volume="2005" Year="2010">
 <Database Name="cv" Series="11497" Issue="184944" />
 </Book>
-<Book Series="New Avengers" Number="60" Volume="2004" Year="2010">
+<Book Series="New Avengers" Number="60" Volume="2005" Year="2010">
 <Database Name="cv" Series="11497" Issue="189508" />
 </Book>
 <Book Series="Uncanny X-Men Annual" Number="2" Volume="2006" Year="2009">
@@ -1374,22 +1374,22 @@
 <Book Series="Secret Warriors" Number="10" Volume="2009" Year="2010">
 <Database Name="cv" Series="25640" Issue="184810" />
 </Book>
-<Book Series="Captain America: Reborn" Number="1" Volume="2009" Year="2009">
-<Database Name="cv" Series="26966" Issue="162615" />
+<Book Series="Reborn" Number="1" Volume="2009" Year="2009">
+<Database Name="cv" Series="171879" Issue="162615" />
 </Book>
-<Book Series="Captain America: Reborn" Number="2" Volume="2009" Year="2009">
-<Database Name="cv" Series="26966" Issue="166223" />
+<Book Series="Reborn" Number="2" Volume="2009" Year="2009">
+<Database Name="cv" Series="171879" Issue="166223" />
 </Book>
-<Book Series="Captain America: Reborn" Number="3" Volume="2009" Year="2009">
-<Database Name="cv" Series="26966" Issue="171208" />
+<Book Series="Reborn" Number="3" Volume="2009" Year="2009">
+<Database Name="cv" Series="171879" Issue="171208" />
 </Book>
-<Book Series="Captain America: Reborn" Number="4" Volume="2009" Year="2010">
+<Book Series="Captain America: Reborn" Number="4" Volume="2010" Year="2010">
 <Database Name="cv" Series="26966" Issue="181437" />
 </Book>
-<Book Series="Captain America: Reborn" Number="5" Volume="2009" Year="2010">
+<Book Series="Captain America: Reborn" Number="5" Volume="2010" Year="2010">
 <Database Name="cv" Series="26966" Issue="187627" />
 </Book>
-<Book Series="Captain America: Reborn" Number="6" Volume="2009" Year="2010">
+<Book Series="Captain America: Reborn" Number="6" Volume="2010" Year="2010">
 <Database Name="cv" Series="26966" Issue="194589" />
 </Book>
 <Book Series="Dark Reign: The List - Avengers" Number="1" Volume="2009" Year="2009">
@@ -1428,7 +1428,7 @@
 <Book Series="Dark Reign: The List - Punisher" Number="1" Volume="2009" Year="2009">
 <Database Name="cv" Series="29101" Issue="179030" />
 </Book>
-<Book Series="Dark Reign: The List - Amazing Spider-Man" Number="1" Volume="2009" Year="2010">
+<Book Series="Dark Reign: The List - Amazing Spider-Man" Number="1" Volume="2010" Year="2010">
 <Database Name="cv" Series="29838" Issue="183670" />
 </Book>
 <Book Series="Thunderbolts" Number="138" Volume="2006" Year="2010">
@@ -1464,7 +1464,7 @@
 <Book Series="Thor" Number="606" Volume="2007" Year="2010">
 <Database Name="cv" Series="18831" Issue="194446" />
 </Book>
-<Book Series="Captain America Reborn: Who Will Wield The Shield?" Number="1" Volume="2009" Year="2010">
+<Book Series="Captain America Reborn: Who Will Wield The Shield?" Number="1" Volume="2010" Year="2010">
 <Database Name="cv" Series="30678" Issue="189493" />
 </Book>
 <Book Series="Ms. Marvel" Number="47" Volume="2006" Year="2010">
@@ -1677,7 +1677,7 @@
 <Book Series="New Mutants" Number="5" Volume="2009" Year="2009">
 <Database Name="cv" Series="26327" Issue="174485" />
 </Book>
-<Book Series="X Necrosha: The Gathering" Number="1" Volume="2009" Year="2010">
+<Book Series="X Necrosha: The Gathering" Number="1" Volume="2010" Year="2010">
 <Database Name="cv" Series="30314" Issue="186683" />
 </Book>
 <Book Series="X Necrosha" Number="1" Volume="2009" Year="2009">
@@ -1836,19 +1836,19 @@
 <Book Series="Daredevil" Number="507" Volume="1998" Year="2010">
 <Database Name="cv" Series="6209" Issue="218357" />
 </Book>
-<Book Series="Captain America" Number="601" Volume="2004" Year="2009">
+<Book Series="Captain America" Number="601" Volume="2005" Year="2009">
 <Database Name="cv" Series="11499" Issue="164034" />
 </Book>
-<Book Series="Captain America" Number="602" Volume="2004" Year="2010">
+<Book Series="Captain America" Number="602" Volume="2005" Year="2010">
 <Database Name="cv" Series="11499" Issue="193414" />
 </Book>
-<Book Series="Captain America" Number="603" Volume="2004" Year="2010">
+<Book Series="Captain America" Number="603" Volume="2005" Year="2010">
 <Database Name="cv" Series="11499" Issue="197668" />
 </Book>
-<Book Series="Captain America" Number="604" Volume="2004" Year="2010">
+<Book Series="Captain America" Number="604" Volume="2005" Year="2010">
 <Database Name="cv" Series="11499" Issue="201710" />
 </Book>
-<Book Series="Captain America" Number="605" Volume="2004" Year="2010">
+<Book Series="Captain America" Number="605" Volume="2005" Year="2010">
 <Database Name="cv" Series="11499" Issue="210223" />
 </Book>
 <Book Series="Secret Warriors" Number="11" Volume="2009" Year="2010">
@@ -1875,10 +1875,10 @@
 <Book Series="Avengers: The Initiative" Number="31" Volume="2007" Year="2010">
 <Database Name="cv" Series="18419" Issue="189500" />
 </Book>
-<Book Series="New Avengers" Number="61" Volume="2004" Year="2010">
+<Book Series="New Avengers" Number="61" Volume="2005" Year="2010">
 <Database Name="cv" Series="11497" Issue="194421" />
 </Book>
-<Book Series="New Avengers" Number="62" Volume="2004" Year="2010">
+<Book Series="New Avengers" Number="62" Volume="2005" Year="2010">
 <Database Name="cv" Series="11497" Issue="198259" />
 </Book>
 <Book Series="Dark Avengers" Number="13" Volume="2009" Year="2010">
@@ -1890,7 +1890,7 @@
 <Book Series="Dark Avengers" Number="15" Volume="2009" Year="2010">
 <Database Name="cv" Series="25512" Issue="200762" />
 </Book>
-<Book Series="Origins of Siege" Number="1" Volume="2009" Year="2010">
+<Book Series="Origins of Siege" Number="1" Volume="2010" Year="2010">
 <Database Name="cv" Series="30823" Issue="190503" />
 </Book>
 <Book Series="Siege: Storming Asgard –– Heroes &amp; Villains" Number="1" Volume="2010" Year="2010">
@@ -1950,7 +1950,7 @@
 <Book Series="Avengers: The Initiative" Number="34" Volume="2007" Year="2010">
 <Database Name="cv" Series="18419" Issue="201700" />
 </Book>
-<Book Series="New Avengers" Number="63" Volume="2004" Year="2010">
+<Book Series="New Avengers" Number="63" Volume="2005" Year="2010">
 <Database Name="cv" Series="11497" Issue="201704" />
 </Book>
 <Book Series="Siege: Captain America" Number="1" Volume="2010" Year="2010">
@@ -1980,7 +1980,7 @@
 <Book Series="Siege: Embedded" Number="4" Volume="2010" Year="2010">
 <Database Name="cv" Series="30906" Issue="213458" />
 </Book>
-<Book Series="New Avengers" Number="64" Volume="2004" Year="2010">
+<Book Series="New Avengers" Number="64" Volume="2005" Year="2010">
 <Database Name="cv" Series="11497" Issue="210216" />
 </Book>
 <Book Series="New Avengers Finale" Number="1" Volume="2010" Year="2010">
@@ -2190,8 +2190,8 @@
 <Book Series="Hulked-Out Heroes" Number="1" Volume="2010" Year="2010">
 <Database Name="cv" Series="32593" Issue="206853" />
 </Book>
-<Book Series="Hulked-Out Heroes" Number="2" Volume="2010" Year="2010">
-<Database Name="cv" Series="32593" Issue="210889" />
+<Book Series="World War Hulks: Hulked-Out Heroes" Number="2" Volume="2010" Year="2010">
+<Database Name="cv" Series="176614" Issue="210889" />
 </Book>
 <Book Series="World War Hulks: Spider-Man vs. Thor" Number="1" Volume="2010" Year="2010">
 <Database Name="cv" Series="34435" Issue="224825" />
@@ -2199,10 +2199,10 @@
 <Book Series="World War Hulks: Spider-Man vs. Thor" Number="2" Volume="2010" Year="2010">
 <Database Name="cv" Series="34435" Issue="227103" />
 </Book>
-<Book Series="World War Hulks: Captain America vs. Wolverine" Number="1" Volume="2010" Year="2010">
+<Book Series="World War Hulks: Wolverine vs. Captain America" Number="1" Volume="2010" Year="2010">
 <Database Name="cv" Series="34414" Issue="224633" />
 </Book>
-<Book Series="World War Hulks: Captain America vs. Wolverine" Number="2" Volume="2010" Year="2010">
+<Book Series="World War Hulks: Wolverine vs. Captain America" Number="2" Volume="2010" Year="2010">
 <Database Name="cv" Series="34414" Issue="227127" />
 </Book>
 <Book Series="Hulk" Number="22" Volume="2008" Year="2010">
@@ -2229,16 +2229,16 @@
 <Book Series="The Amazing Spider-Man" Number="607" Volume="1963" Year="2009">
 <Database Name="cv" Series="2127" Issue="173423" />
 </Book>
-<Book Series="Psylocke" Number="1" Volume="2009" Year="2010">
+<Book Series="Psylocke" Number="1" Volume="2010" Year="2010">
 <Database Name="cv" Series="29299" Issue="181096" />
 </Book>
-<Book Series="Psylocke" Number="2" Volume="2009" Year="2010">
+<Book Series="Psylocke" Number="2" Volume="2010" Year="2010">
 <Database Name="cv" Series="29299" Issue="186067" />
 </Book>
-<Book Series="Psylocke" Number="3" Volume="2009" Year="2010">
+<Book Series="Psylocke" Number="3" Volume="2010" Year="2010">
 <Database Name="cv" Series="29299" Issue="192324" />
 </Book>
-<Book Series="Psylocke" Number="4" Volume="2009" Year="2010">
+<Book Series="Psylocke" Number="4" Volume="2010" Year="2010">
 <Database Name="cv" Series="29299" Issue="197470" />
 </Book>
 <Book Series="Firestar" Number="1" Volume="2010" Year="2010">
@@ -2475,7 +2475,7 @@
 <Book Series="Lockjaw and the Pet Avengers Unleashed" Number="4" Volume="2010" Year="2010">
 <Database Name="cv" Series="31901" Issue="220652" />
 </Book>
-<Book Series="Deadpool Team-Up" Number="899" Volume="2009" Year="2010">
+<Book Series="Deadpool Team-Up" Number="899" Volume="2010" Year="2010">
 <Database Name="cv" Series="29329" Issue="181300" />
 </Book>
 <Book Series="Deadpool" Number="19" Volume="2008" Year="2010">
@@ -2760,10 +2760,10 @@
 <Book Series="Enter The Heroic Age" Number="1" Volume="2010" Year="2010">
 <Database Name="cv" Series="33229" Issue="214815" />
 </Book>
-<Book Series="The Heroic Age: Super Heroes" Number="1" Volume="2010" Year="2010">
+<Book Series="Heroic Age: Heroes" Number="1" Volume="2010" Year="2010">
 <Database Name="cv" Series="35497" Issue="234657" />
 </Book>
-<Book Series="The Heroic Age: Villains" Number="1" Volume="2010" Year="2011">
+<Book Series="The Heroic Age: Villains" Number="1" Volume="2011" Year="2011">
 <Database Name="cv" Series="36738" Issue="244977" />
 </Book>
 <Book Series="Heroic Age: One Month to Live" Number="1" Volume="2010" Year="2010">
@@ -2922,19 +2922,19 @@
 <Book Series="Astonishing Spider-Man &amp; Wolverine" Number="6" Volume="2010" Year="2011">
 <Database Name="cv" Series="32931" Issue="271595" />
 </Book>
-<Book Series="Captain America" Number="606" Volume="2004" Year="2010">
+<Book Series="Captain America" Number="606" Volume="2005" Year="2010">
 <Database Name="cv" Series="11499" Issue="218588" />
 </Book>
-<Book Series="Captain America" Number="607" Volume="2004" Year="2010">
+<Book Series="Captain America" Number="607" Volume="2005" Year="2010">
 <Database Name="cv" Series="11499" Issue="222132" />
 </Book>
-<Book Series="Captain America" Number="608" Volume="2004" Year="2010">
+<Book Series="Captain America" Number="608" Volume="2005" Year="2010">
 <Database Name="cv" Series="11499" Issue="227787" />
 </Book>
-<Book Series="Captain America" Number="609" Volume="2004" Year="2010">
+<Book Series="Captain America" Number="609" Volume="2005" Year="2010">
 <Database Name="cv" Series="11499" Issue="231702" />
 </Book>
-<Book Series="Captain America" Number="610" Volume="2004" Year="2010">
+<Book Series="Captain America" Number="610" Volume="2005" Year="2010">
 <Database Name="cv" Series="11499" Issue="236323" />
 </Book>
 <Book Series="Steve Rogers: Super Soldier" Number="1" Volume="2010" Year="2010">
@@ -3243,28 +3243,28 @@
 <Book Series="Dark Wolverine" Number="87" Volume="2009" Year="2010">
 <Database Name="cv" Series="26883" Issue="219557" />
 </Book>
-<Book Series="Thor: The Mighty Avenger" Number="1" Volume="2010" Year="2010">
+<Book Series="Thor The Mighty Avenger" Number="1" Volume="2010" Year="2010">
 <Database Name="cv" Series="34258" Issue="223488" />
 </Book>
-<Book Series="Thor: The Mighty Avenger" Number="2" Volume="2010" Year="2010">
+<Book Series="Thor The Mighty Avenger" Number="2" Volume="2010" Year="2010">
 <Database Name="cv" Series="34258" Issue="227132" />
 </Book>
-<Book Series="Thor: The Mighty Avenger" Number="3" Volume="2010" Year="2010">
+<Book Series="Thor The Mighty Avenger" Number="3" Volume="2010" Year="2010">
 <Database Name="cv" Series="34258" Issue="229085" />
 </Book>
-<Book Series="Thor: The Mighty Avenger" Number="4" Volume="2010" Year="2010">
+<Book Series="Thor The Mighty Avenger" Number="4" Volume="2010" Year="2010">
 <Database Name="cv" Series="34258" Issue="233886" />
 </Book>
-<Book Series="Thor: The Mighty Avenger" Number="5" Volume="2010" Year="2010">
+<Book Series="Thor The Mighty Avenger" Number="5" Volume="2010" Year="2010">
 <Database Name="cv" Series="34258" Issue="238316" />
 </Book>
-<Book Series="Thor: The Mighty Avenger" Number="6" Volume="2010" Year="2011">
+<Book Series="Thor The Mighty Avenger" Number="6" Volume="2010" Year="2011">
 <Database Name="cv" Series="34258" Issue="246616" />
 </Book>
-<Book Series="Thor: The Mighty Avenger" Number="7" Volume="2010" Year="2011">
+<Book Series="Thor The Mighty Avenger" Number="7" Volume="2010" Year="2011">
 <Database Name="cv" Series="34258" Issue="248520" />
 </Book>
-<Book Series="Thor: The Mighty Avenger" Number="8" Volume="2010" Year="2011">
+<Book Series="Thor The Mighty Avenger" Number="8" Volume="2010" Year="2011">
 <Database Name="cv" Series="34258" Issue="255936" />
 </Book>
 <Book Series="The Uncanny X-Men" Number="530" Volume="1981" Year="2011">
@@ -3303,34 +3303,34 @@
 <Book Series="Franken-Castle" Number="21" Volume="2010" Year="2010">
 <Database Name="cv" Series="33560" Issue="236349" />
 </Book>
-<Book Series="Captain America" Number="611" Volume="2004" Year="2010">
+<Book Series="Captain America" Number="611" Volume="2005" Year="2010">
 <Database Name="cv" Series="11499" Issue="238923" />
 </Book>
-<Book Series="Captain America" Number="612" Volume="2004" Year="2011">
+<Book Series="Captain America" Number="612" Volume="2005" Year="2011">
 <Database Name="cv" Series="11499" Issue="246465" />
 </Book>
-<Book Series="Captain America" Number="613" Volume="2004" Year="2011">
+<Book Series="Captain America" Number="613" Volume="2005" Year="2011">
 <Database Name="cv" Series="11499" Issue="253003" />
 </Book>
-<Book Series="Captain America" Number="614" Volume="2004" Year="2011">
+<Book Series="Captain America" Number="614" Volume="2005" Year="2011">
 <Database Name="cv" Series="11499" Issue="259190" />
 </Book>
-<Book Series="Captain America" Number="615" Volume="2004" Year="2011">
+<Book Series="Captain America" Number="615" Volume="2005" Year="2011">
 <Database Name="cv" Series="11499" Issue="263731" />
 </Book>
-<Book Series="Captain America" Number="615.1" Volume="2004" Year="2011">
+<Book Series="Captain America" Number="615.1" Volume="2005" Year="2011">
 <Database Name="cv" Series="11499" Issue="266624" />
 </Book>
-<Book Series="Captain America" Number="616" Volume="2004" Year="2011">
+<Book Series="Captain America" Number="616" Volume="2005" Year="2011">
 <Database Name="cv" Series="11499" Issue="267208" />
 </Book>
-<Book Series="Captain America" Number="617" Volume="2004" Year="2011">
+<Book Series="Captain America" Number="617" Volume="2005" Year="2011">
 <Database Name="cv" Series="11499" Issue="269012" />
 </Book>
-<Book Series="Captain America" Number="618" Volume="2004" Year="2011">
+<Book Series="Captain America" Number="618" Volume="2005" Year="2011">
 <Database Name="cv" Series="11499" Issue="271548" />
 </Book>
-<Book Series="Captain America" Number="619" Volume="2004" Year="2011">
+<Book Series="Captain America" Number="619" Volume="2005" Year="2011">
 <Database Name="cv" Series="11499" Issue="275794" />
 </Book>
 <Book Series="I am An Avenger" Number="1" Volume="2010" Year="2010">
