@@ -621,8 +621,8 @@
 <Book Series="West Coast Avengers" Number="46" Volume="1985" Year="1989">
 <Database Name="cv" Series="3521" Issue="31453" />
 </Book>
-<Book Series="Avengers West Coast" Number="47" Volume="1989" Year="1989">
-<Database Name="cv" Series="18494" Issue="108597" />
+<Book Series="West Coast Avengers" Number="47" Volume="1985" Year="1989">
+<Database Name="cv" Series="3521" Issue="108597" />
 </Book>
 <Book Series="Avengers West Coast" Number="48" Volume="1989" Year="1989">
 <Database Name="cv" Series="18494" Issue="109903" />
@@ -681,7 +681,7 @@
 <Book Series="Wolverine" Number="16" Volume="1988" Year="1989">
 <Database Name="cv" Series="4250" Issue="64281" />
 </Book>
-<Book Series="Doctor Strange &#38; Doctor Doom: Triumph and Torment" Number="1" Volume="1989" Year="1989">
+<Book Series="Doctor Strange &amp; Doctor Doom: Triumph and Torment" Number="1" Volume="1989" Year="1989">
 <Database Name="cv" Series="23227" Issue="139720" />
 </Book>
 <Book Series="The Uncanny X-Men" Number="244" Volume="1981" Year="1989">
@@ -768,16 +768,16 @@
 <Book Series="Doctor Strange, Sorcerer Supreme" Number="10" Volume="1988" Year="1989">
 <Database Name="cv" Series="4049" Issue="47900" />
 </Book>
-<Book Series="Havok &#38; Wolverine: Meltdown" Number="1" Volume="1989" Year="1989">
+<Book Series="Havok &amp; Wolverine: Meltdown" Number="1" Volume="1988" Year="1988">
 <Database Name="cv" Series="4055" Issue="29050" />
 </Book>
-<Book Series="Havok &#38; Wolverine: Meltdown" Number="2" Volume="1989" Year="1989">
+<Book Series="Havok &amp; Wolverine: Meltdown" Number="2" Volume="1988" Year="1988">
 <Database Name="cv" Series="4055" Issue="29062" />
 </Book>
-<Book Series="Havok &#38; Wolverine: Meltdown" Number="3" Volume="1989" Year="1989">
+<Book Series="Havok &amp; Wolverine: Meltdown" Number="3" Volume="1988" Year="1989">
 <Database Name="cv" Series="4055" Issue="30644" />
 </Book>
-<Book Series="Havok &#38; Wolverine: Meltdown" Number="4" Volume="1989" Year="1989">
+<Book Series="Havok &amp; Wolverine: Meltdown" Number="4" Volume="1988" Year="1989">
 <Database Name="cv" Series="4055" Issue="30684" />
 </Book>
 <Book Series="The Uncanny X-Men" Number="246" Volume="1981" Year="1989">
@@ -1443,7 +1443,7 @@
 <Book Series="Daredevil" Number="300" Volume="1964" Year="1992">
 <Database Name="cv" Series="2190" Issue="35256" />
 </Book>
-<Book Series="Marvel Super-Heroes" Number="8" Volume="1990" Year="1991">
+<Book Series="Marvel Super-Heroes" Number="8" Volume="1990" Year="1992">
 <Database Name="cv" Series="4404" Issue="86090" />
 </Book>
 <Book Series="The Sensational She-Hulk" Number="31" Volume="1989" Year="1991">
