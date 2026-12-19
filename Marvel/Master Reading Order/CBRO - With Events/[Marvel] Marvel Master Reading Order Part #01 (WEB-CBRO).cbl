@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ReadingList xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 <Name>[Marvel] Marvel Master Reading Order Part #01 (WEB-CBRO)</Name>
-<NumIssues>954</NumIssues>
+<NumIssues>957</NumIssues>
 <Books>
 <Book Series="Thor: Son of Asgard" Number="1" Volume="2004" Year="2004">
 <Database Name="cv" Series="21670" Issue="130751" />
@@ -57,19 +57,19 @@
 <Book Series="Wolverine: The Origin" Number="6" Volume="2001" Year="2002">
 <Database Name="cv" Series="18649" Issue="110030" />
 </Book>
-<Book Series="Origin II" Number="1" Volume="2013" Year="2014">
+<Book Series="Origin II" Number="1" Volume="2014" Year="2014">
 <Database Name="cv" Series="70218" Issue="438379" />
 </Book>
-<Book Series="Origin II" Number="2" Volume="2013" Year="2014">
+<Book Series="Origin II" Number="2" Volume="2014" Year="2014">
 <Database Name="cv" Series="70218" Issue="442927" />
 </Book>
-<Book Series="Origin II" Number="3" Volume="2013" Year="2014">
+<Book Series="Origin II" Number="3" Volume="2014" Year="2014">
 <Database Name="cv" Series="70218" Issue="446487" />
 </Book>
-<Book Series="Origin II" Number="4" Volume="2013" Year="2014">
+<Book Series="Origin II" Number="4" Volume="2014" Year="2014">
 <Database Name="cv" Series="70218" Issue="448974" />
 </Book>
-<Book Series="Origin II" Number="5" Volume="2013" Year="2014">
+<Book Series="Origin II" Number="5" Volume="2014" Year="2014">
 <Database Name="cv" Series="70218" Issue="451771" />
 </Book>
 <Book Series="Captain America" Number="255" Volume="1968" Year="1981">
@@ -186,16 +186,16 @@
 <Book Series="Daredevil: The Man Without Fear" Number="5" Volume="1993" Year="1994">
 <Database Name="cv" Series="5000" Issue="38648" />
 </Book>
-<Book Series="Daredevil: Battlin' Jack Murdock" Number="1" Volume="2007" Year="2007">
+<Book Series="Daredevil: Battlin&apos; Jack Murdock" Number="1" Volume="2007" Year="2007">
 <Database Name="cv" Series="18672" Issue="110276" />
 </Book>
-<Book Series="Daredevil: Battlin' Jack Murdock" Number="2" Volume="2007" Year="2007">
+<Book Series="Daredevil: Battlin&apos; Jack Murdock" Number="2" Volume="2007" Year="2007">
 <Database Name="cv" Series="18672" Issue="111444" />
 </Book>
-<Book Series="Daredevil: Battlin' Jack Murdock" Number="3" Volume="2007" Year="2007">
+<Book Series="Daredevil: Battlin&apos; Jack Murdock" Number="3" Volume="2007" Year="2007">
 <Database Name="cv" Series="18672" Issue="113103" />
 </Book>
-<Book Series="Daredevil: Battlin' Jack Murdock" Number="4" Volume="2007" Year="2007">
+<Book Series="Daredevil: Battlin&apos; Jack Murdock" Number="4" Volume="2007" Year="2007">
 <Database Name="cv" Series="18672" Issue="114242" />
 </Book>
 <Book Series="Strange Tales" Number="110" Volume="1951" Year="1963">
@@ -420,6 +420,9 @@
 <Book Series="Tales of Suspense" Number="39" Volume="1959" Year="1963">
 <Database Name="cv" Series="2007" Issue="6428" />
 </Book>
+<Book Series="Tales of Suspense" Number="40" Volume="1959" Year="1963">
+<Database Name="cv" Series="2007" Issue="6467" />
+</Book>
 <Book Series="Tales of Suspense" Number="45" Volume="1959" Year="1963">
 <Database Name="cv" Series="2007" Issue="6692" />
 </Book>
@@ -462,7 +465,7 @@
 <Book Series="Tales to Astonish" Number="44" Volume="1959" Year="1963">
 <Database Name="cv" Series="2008" Issue="6556" />
 </Book>
-<Book Series="Avengers Origins: Ant-Man &#38; The Wasp" Number="1" Volume="2012" Year="2012">
+<Book Series="Avengers Origins: Ant-Man &amp; The Wasp" Number="1" Volume="2012" Year="2012">
 <Database Name="cv" Series="43841" Issue="301210" />
 </Book>
 <Book Series="Fantastic Four" Number="16" Volume="1961" Year="1963">
@@ -564,14 +567,47 @@
 <Book Series="The Avengers" Number="1" Volume="1963" Year="1963">
 <Database Name="cv" Series="2128" Issue="6686" />
 </Book>
-<Book Series="Avengers: Earth's Mightiest Heroes" Number="1" Volume="2005" Year="2005">
+<Book Series="Avengers: Earth&apos;s Mightiest Heroes" Number="1" Volume="2005" Year="2005">
 <Database Name="cv" Series="19690" Issue="118075" />
+</Book>
+<Book Series="X-Men Origins: Iceman" Number="1" Volume="2010" Year="2010">
+<Database Name="cv" Series="29328" Issue="181297" />
+</Book>
+<Book Series="X-Men Origins: Beast" Number="1" Volume="2008" Year="2008">
+<Database Name="cv" Series="22875" Issue="137380" />
+</Book>
+<Book Series="The X-Men" Number="1" Volume="1963" Year="1963">
+<Database Name="cv" Series="2133" Issue="6694" />
+</Book>
+<Book Series="Mythos: X-Men" Number="1" Volume="2006" Year="2006">
+<Database Name="cv" Series="32098" Issue="201469" />
+</Book>
+<Book Series="X-Men Origins: Jean Grey" Number="1" Volume="2008" Year="2008">
+<Database Name="cv" Series="22629" Issue="135782" />
+</Book>
+<Book Series="X-Men Origins: Cyclops" Number="1" Volume="2010" Year="2010">
+<Database Name="cv" Series="31052" Issue="192575" />
+</Book>
+<Book Series="The X-Men" Number="3" Volume="1963" Year="1964">
+<Database Name="cv" Series="2133" Issue="6946" />
+</Book>
+<Book Series="The X-Men" Number="4" Volume="1963" Year="1964">
+<Database Name="cv" Series="2133" Issue="7032" />
+</Book>
+<Book Series="X-Men: Season One" Number="1" Volume="2012" Year="2012">
+<Database Name="cv" Series="46608" Issue="321744" />
 </Book>
 <Book Series="Tales to Astonish" Number="49" Volume="1959" Year="1963">
 <Database Name="cv" Series="2008" Issue="6786" />
 </Book>
 <Book Series="Tales of Suspense" Number="48" Volume="1959" Year="1963">
 <Database Name="cv" Series="2007" Issue="6830" />
+</Book>
+<Book Series="Tales of Suspense" Number="49" Volume="1959" Year="1964">
+<Database Name="cv" Series="2007" Issue="6944" />
+</Book>
+<Book Series="The Avengers" Number="3" Volume="1963" Year="1964">
+<Database Name="cv" Series="2128" Issue="6938" />
 </Book>
 <Book Series="The Avengers" Number="4" Volume="1963" Year="1964">
 <Database Name="cv" Series="2128" Issue="7025" />
@@ -582,7 +618,7 @@
 <Book Series="Captain America: Man Out of Time" Number="2" Volume="2011" Year="2011">
 <Database Name="cv" Series="36480" Issue="249331" />
 </Book>
-<Book Series="Avengers: Earth's Mightiest Heroes" Number="2" Volume="2005" Year="2005">
+<Book Series="Avengers: Earth&apos;s Mightiest Heroes" Number="2" Volume="2005" Year="2005">
 <Database Name="cv" Series="19690" Issue="118080" />
 </Book>
 <Book Series="Fantastic Four" Number="25" Volume="1961" Year="1964">
@@ -597,7 +633,7 @@
 <Book Series="The Avengers" Number="6" Volume="1963" Year="1964">
 <Database Name="cv" Series="2128" Issue="7199" />
 </Book>
-<Book Series="Avengers: Earth's Mightiest Heroes" Number="3" Volume="2005" Year="2005">
+<Book Series="Avengers: Earth&apos;s Mightiest Heroes" Number="3" Volume="2005" Year="2005">
 <Database Name="cv" Series="19690" Issue="118082" />
 </Book>
 <Book Series="Journey into Mystery" Number="101" Volume="1952" Year="1964">
@@ -624,41 +660,11 @@
 <Book Series="Captain America: Man Out of Time" Number="5" Volume="2011" Year="2011">
 <Database Name="cv" Series="36480" Issue="266661" />
 </Book>
-<Book Series="Avengers: Earth's Mightiest Heroes" Number="4" Volume="2005" Year="2005">
+<Book Series="Avengers: Earth&apos;s Mightiest Heroes" Number="4" Volume="2005" Year="2005">
 <Database Name="cv" Series="19690" Issue="118084" />
 </Book>
 <Book Series="The Avengers" Number="9" Volume="1963" Year="1964">
 <Database Name="cv" Series="2128" Issue="7371" />
-</Book>
-<Book Series="X-Men Origins: Iceman" Number="1" Volume="2010" Year="2010">
-<Database Name="cv" Series="29328" Issue="181297" />
-</Book>
-<Book Series="X-Men Origins: Beast" Number="1" Volume="2008" Year="2008">
-<Database Name="cv" Series="22875" Issue="137380" />
-</Book>
-<Book Series="The X-Men" Number="1" Volume="1963" Year="1963">
-<Database Name="cv" Series="2133" Issue="6694" />
-</Book>
-<Book Series="Mythos: X-Men" Number="1" Volume="2005" Year="2005">
-<Database Name="cv" Series="32098" Issue="201469" />
-</Book>
-<Book Series="X-Men Origins: Jean Grey" Number="1" Volume="2008" Year="2008">
-<Database Name="cv" Series="22629" Issue="135782" />
-</Book>
-<Book Series="X-Men Origins: Cyclops" Number="1" Volume="2010" Year="2010">
-<Database Name="cv" Series="31052" Issue="192575" />
-</Book>
-<Book Series="The X-Men" Number="3" Volume="1963" Year="1964">
-<Database Name="cv" Series="2133" Issue="6946" />
-</Book>
-<Book Series="The X-Men" Number="4" Volume="1963" Year="1964">
-<Database Name="cv" Series="2133" Issue="7032" />
-</Book>
-<Book Series="X-Men: Season One" Number="1" Volume="2012" Year="2012">
-<Database Name="cv" Series="46608" Issue="321744" />
-</Book>
-<Book Series="Tales of Suspense" Number="49" Volume="1959" Year="1964">
-<Database Name="cv" Series="2007" Issue="6944" />
 </Book>
 <Book Series="Tales of Suspense" Number="50" Volume="1959" Year="1964">
 <Database Name="cv" Series="2007" Issue="6990" />
@@ -792,6 +798,9 @@
 <Book Series="The Amazing Spider-Man Annual" Number="1" Volume="1964" Year="1964">
 <Database Name="cv" Series="2189" Issue="6837" />
 </Book>
+<Book Series="Fantastic Four" Number="28" Volume="1961" Year="1964">
+<Database Name="cv" Series="2045" Issue="7200" />
+</Book>
 <Book Series="Strange Tales" Number="126" Volume="1951" Year="1964">
 <Database Name="cv" Series="18066" Issue="110997" />
 </Book>
@@ -801,9 +810,6 @@
 <Book Series="Strange Tales" Number="128" Volume="1951" Year="1965">
 <Database Name="cv" Series="18066" Issue="111040" />
 </Book>
-<Book Series="Fantastic Four" Number="28" Volume="1961" Year="1964">
-<Database Name="cv" Series="2045" Issue="7200" />
-</Book>
 <Book Series="Fantastic Four" Number="29" Volume="1961" Year="1964">
 <Database Name="cv" Series="2045" Issue="7256" />
 </Book>
@@ -812,6 +818,9 @@
 </Book>
 <Book Series="Fantastic Four Annual" Number="2" Volume="1963" Year="1964">
 <Database Name="cv" Series="2129" Issue="6838" />
+</Book>
+<Book Series="Daredevil" Number="1" Volume="1964" Year="1964">
+<Database Name="cv" Series="2190" Issue="7067" />
 </Book>
 <Book Series="Untold Tales of Spider-Man" Number="17" Volume="1995" Year="1997">
 <Database Name="cv" Series="5562" Issue="43283" />
@@ -945,7 +954,7 @@
 <Book Series="The X-Men" Number="13" Volume="1963" Year="1965">
 <Database Name="cv" Series="2133" Issue="8037" />
 </Book>
-<Book Series="Avengers: Earth's Mightiest Heroes" Number="5" Volume="2005" Year="2005">
+<Book Series="Avengers: Earth&apos;s Mightiest Heroes" Number="5" Volume="2005" Year="2005">
 <Database Name="cv" Series="19690" Issue="118085" />
 </Book>
 <Book Series="The Avengers" Number="15" Volume="1963" Year="1965">
@@ -954,16 +963,16 @@
 <Book Series="The Avengers" Number="16" Volume="1963" Year="1965">
 <Database Name="cv" Series="2128" Issue="7774" />
 </Book>
-<Book Series="Avengers: Earth's Mightiest Heroes" Number="6" Volume="2005" Year="2005">
+<Book Series="Avengers: Earth&apos;s Mightiest Heroes" Number="6" Volume="2005" Year="2005">
 <Database Name="cv" Series="19690" Issue="118086" />
 </Book>
-<Book Series="Avengers: Earth's Mightiest Heroes" Number="7" Volume="2005" Year="2005">
+<Book Series="Avengers: Earth&apos;s Mightiest Heroes" Number="7" Volume="2005" Year="2005">
 <Database Name="cv" Series="19690" Issue="118087" />
 </Book>
-<Book Series="Avengers: Earth's Mightiest Heroes" Number="8" Volume="2005" Year="2005">
+<Book Series="Avengers: Earth&apos;s Mightiest Heroes" Number="8" Volume="2005" Year="2005">
 <Database Name="cv" Series="19690" Issue="118089" />
 </Book>
-<Book Series="Avengers Origins: Scarlet Witch &#38; Quicksilver" Number="1" Volume="2012" Year="2012">
+<Book Series="Avengers Origins: Scarlet Witch &amp; Quicksilver" Number="1" Volume="2012" Year="2012">
 <Database Name="cv" Series="44148" Issue="303673" />
 </Book>
 <Book Series="Tales to Astonish" Number="60" Volume="1959" Year="1964">
@@ -1551,11 +1560,11 @@
 <Book Series="Fantastic Four" Number="67" Volume="1961" Year="1967">
 <Database Name="cv" Series="2045" Issue="9685" />
 </Book>
-<Book Series="Fantastic Four Annual" Number="5" Volume="1963" Year="1967">
-<Database Name="cv" Series="2129" Issue="9715" />
-</Book>
 <Book Series="Fantastic Four" Number="68" Volume="1961" Year="1967">
 <Database Name="cv" Series="2045" Issue="9754" />
+</Book>
+<Book Series="Fantastic Four Annual" Number="5" Volume="1963" Year="1967">
+<Database Name="cv" Series="2129" Issue="9715" />
 </Book>
 <Book Series="Fantastic Four" Number="69" Volume="1961" Year="1967">
 <Database Name="cv" Series="2045" Issue="9816" />
@@ -1569,6 +1578,21 @@
 <Book Series="Fantastic Four" Number="72" Volume="1961" Year="1968">
 <Database Name="cv" Series="2045" Issue="111735" />
 </Book>
+<Book Series="Thor" Number="143" Volume="1966" Year="1967">
+<Database Name="cv" Series="2294" Issue="9564" />
+</Book>
+<Book Series="Thor" Number="144" Volume="1966" Year="1967">
+<Database Name="cv" Series="2294" Issue="9624" />
+</Book>
+<Book Series="Thor" Number="145" Volume="1966" Year="1967">
+<Database Name="cv" Series="2294" Issue="9694" />
+</Book>
+<Book Series="Thor" Number="146" Volume="1966" Year="1967">
+<Database Name="cv" Series="2294" Issue="9762" />
+</Book>
+<Book Series="Thor" Number="147" Volume="1966" Year="1967">
+<Database Name="cv" Series="2294" Issue="9824" />
+</Book>
 <Book Series="Daredevil" Number="35" Volume="1964" Year="1967">
 <Database Name="cv" Series="2190" Issue="9815" />
 </Book>
@@ -1581,8 +1605,38 @@
 <Book Series="Daredevil" Number="38" Volume="1964" Year="1968">
 <Database Name="cv" Series="2190" Issue="114012" />
 </Book>
+<Book Series="Thor" Number="148" Volume="1966" Year="1968">
+<Database Name="cv" Series="2294" Issue="9887" />
+</Book>
+<Book Series="Thor" Number="149" Volume="1966" Year="1968">
+<Database Name="cv" Series="2294" Issue="9944" />
+</Book>
+<Book Series="Thor" Number="150" Volume="1966" Year="1968">
+<Database Name="cv" Series="2294" Issue="113939" />
+</Book>
 <Book Series="Fantastic Four" Number="73" Volume="1961" Year="1968">
 <Database Name="cv" Series="2045" Issue="136901" />
+</Book>
+<Book Series="Thor" Number="151" Volume="1966" Year="1968">
+<Database Name="cv" Series="2294" Issue="124579" />
+</Book>
+<Book Series="Thor" Number="152" Volume="1966" Year="1968">
+<Database Name="cv" Series="2294" Issue="124580" />
+</Book>
+<Book Series="Thor" Number="153" Volume="1966" Year="1968">
+<Database Name="cv" Series="2294" Issue="124581" />
+</Book>
+<Book Series="Thor" Number="154" Volume="1966" Year="1968">
+<Database Name="cv" Series="2294" Issue="124582" />
+</Book>
+<Book Series="Thor" Number="155" Volume="1966" Year="1968">
+<Database Name="cv" Series="2294" Issue="124583" />
+</Book>
+<Book Series="Thor" Number="156" Volume="1966" Year="1968">
+<Database Name="cv" Series="2294" Issue="124584" />
+</Book>
+<Book Series="Thor" Number="157" Volume="1966" Year="1968">
+<Database Name="cv" Series="2294" Issue="124585" />
 </Book>
 <Book Series="The Amazing Spider-Man" Number="59" Volume="1963" Year="1968">
 <Database Name="cv" Series="2127" Issue="109464" />
@@ -1872,34 +1926,34 @@
 <Book Series="The Avengers" Number="58" Volume="1963" Year="1968">
 <Database Name="cv" Series="2128" Issue="113994" />
 </Book>
-<Book Series="Avengers: Earth's Mightiest Heroes II" Number="1" Volume="2007" Year="2007">
+<Book Series="Avengers: Earth&apos;s Mightiest Heroes II" Number="1" Volume="2007" Year="2007">
 <Database Name="cv" Series="18603" Issue="118621" />
 </Book>
-<Book Series="Avengers: Earth's Mightiest Heroes II" Number="2" Volume="2007" Year="2007">
+<Book Series="Avengers: Earth&apos;s Mightiest Heroes II" Number="2" Volume="2007" Year="2007">
 <Database Name="cv" Series="18603" Issue="119724" />
 </Book>
-<Book Series="Avengers: Earth's Mightiest Heroes II" Number="3" Volume="2007" Year="2007">
+<Book Series="Avengers: Earth&apos;s Mightiest Heroes II" Number="3" Volume="2007" Year="2007">
 <Database Name="cv" Series="18603" Issue="140966" />
 </Book>
-<Book Series="Avengers: Earth's Mightiest Heroes II" Number="4" Volume="2007" Year="2007">
+<Book Series="Avengers: Earth&apos;s Mightiest Heroes II" Number="4" Volume="2007" Year="2007">
 <Database Name="cv" Series="18603" Issue="141072" />
 </Book>
 <Book Series="The Avengers" Number="59" Volume="1963" Year="1968">
 <Database Name="cv" Series="2128" Issue="113995" />
 </Book>
-<Book Series="Avengers: Earth's Mightiest Heroes II" Number="5" Volume="2007" Year="2007">
+<Book Series="Avengers: Earth&apos;s Mightiest Heroes II" Number="5" Volume="2007" Year="2007">
 <Database Name="cv" Series="18603" Issue="143335" />
 </Book>
 <Book Series="The Avengers" Number="60" Volume="1963" Year="1969">
 <Database Name="cv" Series="2128" Issue="9987" />
 </Book>
-<Book Series="Avengers: Earth's Mightiest Heroes II" Number="6" Volume="2007" Year="2007">
+<Book Series="Avengers: Earth&apos;s Mightiest Heroes II" Number="6" Volume="2007" Year="2007">
 <Database Name="cv" Series="18603" Issue="141073" />
 </Book>
-<Book Series="Avengers: Earth's Mightiest Heroes II" Number="7" Volume="2007" Year="2007">
+<Book Series="Avengers: Earth&apos;s Mightiest Heroes II" Number="7" Volume="2007" Year="2007">
 <Database Name="cv" Series="18603" Issue="109767" />
 </Book>
-<Book Series="Avengers: Earth's Mightiest Heroes II" Number="8" Volume="2007" Year="2007">
+<Book Series="Avengers: Earth&apos;s Mightiest Heroes II" Number="8" Volume="2007" Year="2007">
 <Database Name="cv" Series="18603" Issue="111119" />
 </Book>
 <Book Series="Avengers Origins: Vision" Number="1" Volume="2012" Year="2012">
@@ -1928,51 +1982,6 @@
 </Book>
 <Book Series="Sub-Mariner" Number="6" Volume="1968" Year="1968">
 <Database Name="cv" Series="2413" Issue="109021" />
-</Book>
-<Book Series="Thor" Number="143" Volume="1966" Year="1967">
-<Database Name="cv" Series="2294" Issue="9564" />
-</Book>
-<Book Series="Thor" Number="144" Volume="1966" Year="1967">
-<Database Name="cv" Series="2294" Issue="9624" />
-</Book>
-<Book Series="Thor" Number="145" Volume="1966" Year="1967">
-<Database Name="cv" Series="2294" Issue="9694" />
-</Book>
-<Book Series="Thor" Number="146" Volume="1966" Year="1967">
-<Database Name="cv" Series="2294" Issue="9762" />
-</Book>
-<Book Series="Thor" Number="147" Volume="1966" Year="1967">
-<Database Name="cv" Series="2294" Issue="9824" />
-</Book>
-<Book Series="Thor" Number="148" Volume="1966" Year="1968">
-<Database Name="cv" Series="2294" Issue="9887" />
-</Book>
-<Book Series="Thor" Number="149" Volume="1966" Year="1968">
-<Database Name="cv" Series="2294" Issue="9944" />
-</Book>
-<Book Series="Thor" Number="150" Volume="1966" Year="1968">
-<Database Name="cv" Series="2294" Issue="113939" />
-</Book>
-<Book Series="Thor" Number="151" Volume="1966" Year="1968">
-<Database Name="cv" Series="2294" Issue="124579" />
-</Book>
-<Book Series="Thor" Number="152" Volume="1966" Year="1968">
-<Database Name="cv" Series="2294" Issue="124580" />
-</Book>
-<Book Series="Thor" Number="153" Volume="1966" Year="1968">
-<Database Name="cv" Series="2294" Issue="124581" />
-</Book>
-<Book Series="Thor" Number="154" Volume="1966" Year="1968">
-<Database Name="cv" Series="2294" Issue="124582" />
-</Book>
-<Book Series="Thor" Number="155" Volume="1966" Year="1968">
-<Database Name="cv" Series="2294" Issue="124583" />
-</Book>
-<Book Series="Thor" Number="156" Volume="1966" Year="1968">
-<Database Name="cv" Series="2294" Issue="124584" />
-</Book>
-<Book Series="Thor" Number="157" Volume="1966" Year="1968">
-<Database Name="cv" Series="2294" Issue="124585" />
 </Book>
 <Book Series="Tales to Astonish" Number="92" Volume="1959" Year="1967">
 <Database Name="cv" Series="2008" Issue="9432" />
