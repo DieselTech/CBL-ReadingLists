@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ReadingList xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 <Name>[Marvel] Marvel Master Reading Order Part #03 (WEB-CBRO)</Name>
-<NumIssues>846</NumIssues>
+<NumIssues>842</NumIssues>
 <Books>
 <Book Series="Moon Knight" Number="1" Volume="1980" Year="1980">
 <Database Name="cv" Series="3052" Issue="20803" />
@@ -231,6 +231,15 @@
 <Book Series="The Amazing Spider-Man" Number="228" Volume="1963" Year="1982">
 <Database Name="cv" Series="2127" Issue="22152" />
 </Book>
+<Book Series="Marvel Super Hero Contest of Champions" Number="1" Volume="1982" Year="1982">
+<Database Name="cv" Series="3147" Issue="22234" />
+</Book>
+<Book Series="Marvel Super Hero Contest of Champions" Number="2" Volume="1982" Year="1982">
+<Database Name="cv" Series="3147" Issue="22304" />
+</Book>
+<Book Series="Marvel Super Hero Contest of Champions" Number="3" Volume="1982" Year="1982">
+<Database Name="cv" Series="3147" Issue="22378" />
+</Book>
 <Book Series="The Uncanny X-Men" Number="154" Volume="1981" Year="1982">
 <Database Name="cv" Series="3092" Issue="21952" />
 </Book>
@@ -251,15 +260,6 @@
 </Book>
 <Book Series="The Uncanny X-Men" Number="160" Volume="1981" Year="1982">
 <Database Name="cv" Series="3092" Issue="22393" />
-</Book>
-<Book Series="Marvel Super Hero Contest of Champions" Number="1" Volume="1982" Year="1982">
-<Database Name="cv" Series="3147" Issue="22234" />
-</Book>
-<Book Series="Contest of Champions" Number="2" Volume="2015" Year="2016">
-<Database Name="cv" Series="85088" Issue="504933" />
-</Book>
-<Book Series="Contest of Champions" Number="3" Volume="2015" Year="2016">
-<Database Name="cv" Series="85088" Issue="507769" />
 </Book>
 <Book Series="Magik (Storm and Illyana Limited Series)" Number="1" Volume="1983" Year="1983">
 <Database Name="cv" Series="3230" Issue="23731" />
@@ -1386,6 +1386,15 @@
 <Book Series="What If? Secret Wars" Number="1" Volume="2009" Year="2009">
 <Database Name="cv" Series="25308" Issue="149482" />
 </Book>
+<Book Series="The New Mutants" Number="18" Volume="1983" Year="1984">
+<Database Name="cv" Series="3234" Issue="24627" />
+</Book>
+<Book Series="The New Mutants" Number="19" Volume="1983" Year="1984">
+<Database Name="cv" Series="3234" Issue="24717" />
+</Book>
+<Book Series="The New Mutants" Number="20" Volume="1983" Year="1984">
+<Database Name="cv" Series="3234" Issue="24818" />
+</Book>
 <Book Series="The Uncanny X-Men" Number="184" Volume="1981" Year="1984">
 <Database Name="cv" Series="3092" Issue="24620" />
 </Book>
@@ -1496,18 +1505,6 @@
 </Book>
 <Book Series="Rom" Number="66" Volume="1979" Year="1985">
 <Database Name="cv" Series="3010" Issue="25495" />
-</Book>
-<Book Series="Marvel Fanfare" Number="10" Volume="1982" Year="1983">
-<Database Name="cv" Series="3143" Issue="23377" />
-</Book>
-<Book Series="Marvel Fanfare" Number="11" Volume="1982" Year="1983">
-<Database Name="cv" Series="3143" Issue="23634" />
-</Book>
-<Book Series="Marvel Fanfare" Number="12" Volume="1982" Year="1984">
-<Database Name="cv" Series="3143" Issue="23880" />
-</Book>
-<Book Series="Marvel Fanfare" Number="13" Volume="1982" Year="1984">
-<Database Name="cv" Series="3143" Issue="24101" />
 </Book>
 <Book Series="Captain America" Number="293" Volume="1968" Year="1984">
 <Database Name="cv" Series="2400" Issue="24299" />
@@ -1649,15 +1646,6 @@
 </Book>
 <Book Series="Fantastic Four" Number="275" Volume="1961" Year="1985">
 <Database Name="cv" Series="2045" Issue="25260" />
-</Book>
-<Book Series="The New Mutants" Number="18" Volume="1983" Year="1984">
-<Database Name="cv" Series="3234" Issue="24627" />
-</Book>
-<Book Series="The New Mutants" Number="19" Volume="1983" Year="1984">
-<Database Name="cv" Series="3234" Issue="24717" />
-</Book>
-<Book Series="The New Mutants" Number="20" Volume="1983" Year="1984">
-<Database Name="cv" Series="3234" Issue="24818" />
 </Book>
 <Book Series="The New Mutants" Number="21" Volume="1983" Year="1984">
 <Database Name="cv" Series="3234" Issue="24913" />
@@ -1811,18 +1799,6 @@
 </Book>
 <Book Series="Balder the Brave" Number="4" Volume="1985" Year="1986">
 <Database Name="cv" Series="3471" Issue="26785" />
-</Book>
-<Book Series="Power Man and Iron Fist" Number="122" Volume="1978" Year="1986">
-<Database Name="cv" Series="2959" Issue="134301" />
-</Book>
-<Book Series="Power Man and Iron Fist" Number="123" Volume="1978" Year="1986">
-<Database Name="cv" Series="2959" Issue="134302" />
-</Book>
-<Book Series="Power Man and Iron Fist" Number="124" Volume="1978" Year="1986">
-<Database Name="cv" Series="2959" Issue="86081" />
-</Book>
-<Book Series="Power Man and Iron Fist" Number="125" Volume="1978" Year="1986">
-<Database Name="cv" Series="2959" Issue="86082" />
 </Book>
 <Book Series="Doctor Strange" Number="67" Volume="1974" Year="1984">
 <Database Name="cv" Series="2676" Issue="24784" />
@@ -2147,6 +2123,18 @@
 </Book>
 <Book Series="The Amazing Spider-Man" Number="278" Volume="1963" Year="1986">
 <Database Name="cv" Series="2127" Issue="26982" />
+</Book>
+<Book Series="Power Man and Iron Fist" Number="122" Volume="1978" Year="1986">
+<Database Name="cv" Series="2959" Issue="134301" />
+</Book>
+<Book Series="Power Man and Iron Fist" Number="123" Volume="1978" Year="1986">
+<Database Name="cv" Series="2959" Issue="134302" />
+</Book>
+<Book Series="Power Man and Iron Fist" Number="124" Volume="1978" Year="1986">
+<Database Name="cv" Series="2959" Issue="86081" />
+</Book>
+<Book Series="Power Man and Iron Fist" Number="125" Volume="1978" Year="1986">
+<Database Name="cv" Series="2959" Issue="86082" />
 </Book>
 <Book Series="Iron Man" Number="198" Volume="1968" Year="1985">
 <Database Name="cv" Series="2407" Issue="25881" />
@@ -2544,4 +2532,3 @@
 </Books>
 <Matchers />
 </ReadingList>
-
