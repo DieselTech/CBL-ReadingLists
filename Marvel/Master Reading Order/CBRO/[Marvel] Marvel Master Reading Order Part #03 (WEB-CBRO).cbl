@@ -1656,6 +1656,12 @@
 <Book Series="The Uncanny X-Men" Number="192" Volume="1981" Year="1985">
 <Database Name="cv" Series="3092" Issue="25406" />
 </Book>
+<Book Series="X-Men/Alpha Flight" Number="1" Volume="1985" Year="1985">
+<Database Name="cv" Series="3522" Issue="57851" />
+</Book>
+<Book Series="X-Men/Alpha Flight" Number="2" Volume="1985" Year="1986">
+<Database Name="cv" Series="3522" Issue="57852" />
+</Book>
 <Book Series="The Uncanny X-Men" Number="193" Volume="1981" Year="1985">
 <Database Name="cv" Series="3092" Issue="25500" />
 </Book>
@@ -1688,18 +1694,6 @@
 </Book>
 <Book Series="Balder the Brave" Number="4" Volume="1985" Year="1986">
 <Database Name="cv" Series="3471" Issue="26785" />
-</Book>
-<Book Series="Power Man and Iron Fist" Number="122" Volume="1978" Year="1986">
-<Database Name="cv" Series="2959" Issue="134301" />
-</Book>
-<Book Series="Power Man and Iron Fist" Number="123" Volume="1978" Year="1986">
-<Database Name="cv" Series="2959" Issue="134302" />
-</Book>
-<Book Series="Power Man and Iron Fist" Number="124" Volume="1978" Year="1986">
-<Database Name="cv" Series="2959" Issue="86081" />
-</Book>
-<Book Series="Power Man and Iron Fist" Number="125" Volume="1978" Year="1986">
-<Database Name="cv" Series="2959" Issue="86082" />
 </Book>
 <Book Series="Doctor Strange" Number="67" Volume="1974" Year="1984">
 <Database Name="cv" Series="2676" Issue="24784" />
@@ -1899,11 +1893,9 @@
 <Book Series="The Amazing Spider-Man" Number="278" Volume="1963" Year="1986">
 <Database Name="cv" Series="2127" Issue="26982" />
 </Book>
-<Book Series="X-Men/Alpha Flight" Number="1" Volume="1985" Year="1985">
-<Database Name="cv" Series="3522" Issue="57851" />
+<Book Series="Power Man and Iron Fist" Number="122" Volume="1978" Year="1986">
+<Database Name="cv" Series="2959" Issue="134301" />
 </Book>
-<Book Series="X-Men/Alpha Flight" Number="2" Volume="1985" Year="1986">
-<Database Name="cv" Series="3522" Issue="57852" />
 </Book>
 <Book Series="Iron Man" Number="198" Volume="1968" Year="1985">
 <Database Name="cv" Series="2407" Issue="25881" />
@@ -2265,4 +2257,3 @@
 </Books>
 <Matchers />
 </ReadingList>
-
