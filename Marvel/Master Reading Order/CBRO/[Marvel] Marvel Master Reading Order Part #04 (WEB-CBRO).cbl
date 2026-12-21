@@ -162,9 +162,6 @@
 <Book Series="The Incredible Hulk" Number="339" Volume="1968" Year="1988">
 <Database Name="cv" Series="2406" Issue="29144" />
 </Book>
-<Book Series="The Incredible Hulk" Number="340" Volume="1968" Year="1988">
-<Database Name="cv" Series="2406" Issue="29262" />
-</Book>
 <Book Series="The Avengers" Number="281" Volume="1963" Year="1987">
 <Database Name="cv" Series="2128" Issue="28333" />
 </Book>
@@ -444,48 +441,6 @@
 <Book Series="The Uncanny X-Men" Number="238" Volume="1981" Year="1988">
 <Database Name="cv" Series="3092" Issue="30360" />
 </Book>
-<Book Series="The Silver Surfer" Number="1" Volume="1988" Year="1988">
-<Database Name="cv" Series="4070" Issue="30442" />
-</Book>
-<Book Series="The Silver Surfer" Number="2" Volume="1988" Year="1989">
-<Database Name="cv" Series="4070" Issue="30790" />
-</Book>
-<Book Series="The Incredible Hulk" Number="351" Volume="1968" Year="1989">
-<Database Name="cv" Series="2406" Issue="30781" />
-</Book>
-<Book Series="The Incredible Hulk" Number="352" Volume="1968" Year="1989">
-<Database Name="cv" Series="2406" Issue="30890" />
-</Book>
-<Book Series="The Incredible Hulk" Number="353" Volume="1968" Year="1989">
-<Database Name="cv" Series="2406" Issue="30991" />
-</Book>
-<Book Series="The Incredible Hulk" Number="354" Volume="1968" Year="1989">
-<Database Name="cv" Series="2406" Issue="31102" />
-</Book>
-<Book Series="The Incredible Hulk" Number="355" Volume="1968" Year="1989">
-<Database Name="cv" Series="2406" Issue="31214" />
-</Book>
-<Book Series="The Incredible Hulk" Number="356" Volume="1968" Year="1989">
-<Database Name="cv" Series="2406" Issue="31325" />
-</Book>
-<Book Series="The Incredible Hulk" Number="357" Volume="1968" Year="1989">
-<Database Name="cv" Series="2406" Issue="31436" />
-</Book>
-<Book Series="The Incredible Hulk" Number="358" Volume="1968" Year="1989">
-<Database Name="cv" Series="2406" Issue="31540" />
-</Book>
-<Book Series="The Incredible Hulk" Number="359" Volume="1968" Year="1989">
-<Database Name="cv" Series="2406" Issue="31653" />
-</Book>
-<Book Series="The Incredible Hulk" Number="360" Volume="1968" Year="1989">
-<Database Name="cv" Series="2406" Issue="31763" />
-</Book>
-<Book Series="The Incredible Hulk" Number="361" Volume="1968" Year="1989">
-<Database Name="cv" Series="2406" Issue="31868" />
-</Book>
-<Book Series="The Incredible Hulk" Number="362" Volume="1968" Year="1989">
-<Database Name="cv" Series="2406" Issue="31922" />
-</Book>
 <Book Series="The Amazing Spider-Man" Number="308" Volume="1963" Year="1988">
 <Database Name="cv" Series="2127" Issue="30301" />
 </Book>
@@ -621,8 +576,8 @@
 <Book Series="West Coast Avengers" Number="46" Volume="1985" Year="1989">
 <Database Name="cv" Series="3521" Issue="31453" />
 </Book>
-<Book Series="Avengers West Coast" Number="47" Volume="1989" Year="1989">
-<Database Name="cv" Series="18494" Issue="108597" />
+<Book Series="West Coast Avengers" Number="47" Volume="1985" Year="1989">
+<Database Name="cv" Series="3521" Issue="108597" />
 </Book>
 <Book Series="Avengers West Coast" Number="48" Volume="1989" Year="1989">
 <Database Name="cv" Series="18494" Issue="109903" />
@@ -632,6 +587,42 @@
 </Book>
 <Book Series="Spider-Man: Parallel Lives" Number="1" Volume="1989" Year="1989">
 <Database Name="cv" Series="27473" Issue="167456" />
+</Book>
+<Book Series="The Incredible Hulk" Number="351" Volume="1968" Year="1989">
+<Database Name="cv" Series="2406" Issue="30781" />
+</Book>
+<Book Series="The Incredible Hulk" Number="352" Volume="1968" Year="1989">
+<Database Name="cv" Series="2406" Issue="30890" />
+</Book>
+<Book Series="The Incredible Hulk" Number="353" Volume="1968" Year="1989">
+<Database Name="cv" Series="2406" Issue="30991" />
+</Book>
+<Book Series="The Incredible Hulk" Number="354" Volume="1968" Year="1989">
+<Database Name="cv" Series="2406" Issue="31102" />
+</Book>
+<Book Series="The Incredible Hulk" Number="355" Volume="1968" Year="1989">
+<Database Name="cv" Series="2406" Issue="31214" />
+</Book>
+<Book Series="The Incredible Hulk" Number="356" Volume="1968" Year="1989">
+<Database Name="cv" Series="2406" Issue="31325" />
+</Book>
+<Book Series="The Incredible Hulk" Number="357" Volume="1968" Year="1989">
+<Database Name="cv" Series="2406" Issue="31436" />
+</Book>
+<Book Series="The Incredible Hulk" Number="358" Volume="1968" Year="1989">
+<Database Name="cv" Series="2406" Issue="31540" />
+</Book>
+<Book Series="The Incredible Hulk" Number="359" Volume="1968" Year="1989">
+<Database Name="cv" Series="2406" Issue="31653" />
+</Book>
+<Book Series="The Incredible Hulk" Number="360" Volume="1968" Year="1989">
+<Database Name="cv" Series="2406" Issue="31763" />
+</Book>
+<Book Series="The Incredible Hulk" Number="361" Volume="1968" Year="1989">
+<Database Name="cv" Series="2406" Issue="31868" />
+</Book>
+<Book Series="The Incredible Hulk" Number="362" Volume="1968" Year="1989">
+<Database Name="cv" Series="2406" Issue="31922" />
 </Book>
 <Book Series="Wolverine" Number="1" Volume="1988" Year="1988">
 <Database Name="cv" Series="4250" Issue="64266" />
@@ -681,7 +672,7 @@
 <Book Series="Wolverine" Number="16" Volume="1988" Year="1989">
 <Database Name="cv" Series="4250" Issue="64281" />
 </Book>
-<Book Series="Doctor Strange &#38; Doctor Doom: Triumph and Torment" Number="1" Volume="1989" Year="1989">
+<Book Series="Doctor Strange &amp; Doctor Doom: Triumph and Torment" Number="1" Volume="1989" Year="1989">
 <Database Name="cv" Series="23227" Issue="139720" />
 </Book>
 <Book Series="The Uncanny X-Men" Number="244" Volume="1981" Year="1989">
@@ -762,22 +753,31 @@
 <Book Series="The Sensational She-Hulk" Number="8" Volume="1989" Year="1989">
 <Database Name="cv" Series="4243" Issue="31930" />
 </Book>
+<Book Series="Avengers West Coast" Number="57" Volume="1989" Year="1990">
+<Database Name="cv" Series="18494" Issue="114077" />
+</Book>
 <Book Series="Doctor Strange, Sorcerer Supreme" Number="9" Volume="1988" Year="1989">
 <Database Name="cv" Series="4049" Issue="47899" />
 </Book>
 <Book Series="Doctor Strange, Sorcerer Supreme" Number="10" Volume="1988" Year="1989">
 <Database Name="cv" Series="4049" Issue="47900" />
 </Book>
-<Book Series="Havok &#38; Wolverine: Meltdown" Number="1" Volume="1989" Year="1989">
+<Book Series="Iron Man" Number="249" Volume="1968" Year="1989">
+<Database Name="cv" Series="2407" Issue="31923" />
+</Book>
+<Book Series="Iron Man" Number="250" Volume="1968" Year="1989">
+<Database Name="cv" Series="2407" Issue="32000" />
+</Book>
+<Book Series="Havok &amp; Wolverine: Meltdown" Number="1" Volume="1988" Year="1988">
 <Database Name="cv" Series="4055" Issue="29050" />
 </Book>
-<Book Series="Havok &#38; Wolverine: Meltdown" Number="2" Volume="1989" Year="1989">
+<Book Series="Havok &amp; Wolverine: Meltdown" Number="2" Volume="1988" Year="1988">
 <Database Name="cv" Series="4055" Issue="29062" />
 </Book>
-<Book Series="Havok &#38; Wolverine: Meltdown" Number="3" Volume="1989" Year="1989">
+<Book Series="Havok &amp; Wolverine: Meltdown" Number="3" Volume="1988" Year="1989">
 <Database Name="cv" Series="4055" Issue="30644" />
 </Book>
-<Book Series="Havok &#38; Wolverine: Meltdown" Number="4" Volume="1989" Year="1989">
+<Book Series="Havok &amp; Wolverine: Meltdown" Number="4" Volume="1988" Year="1989">
 <Database Name="cv" Series="4055" Issue="30684" />
 </Book>
 <Book Series="The Uncanny X-Men" Number="246" Volume="1981" Year="1989">
@@ -848,12 +848,6 @@
 </Book>
 <Book Series="Wolverine" Number="23" Volume="1988" Year="1990">
 <Database Name="cv" Series="4250" Issue="64287" />
-</Book>
-<Book Series="Avengers West Coast" Number="56" Volume="1989" Year="1990">
-<Database Name="cv" Series="18494" Issue="114102" />
-</Book>
-<Book Series="Avengers West Coast" Number="57" Volume="1989" Year="1990">
-<Database Name="cv" Series="18494" Issue="114077" />
 </Book>
 <Book Series="Iron Man: Legacy of Doom" Number="1" Volume="2008" Year="2008">
 <Database Name="cv" Series="21248" Issue="127842" />
@@ -1182,16 +1176,16 @@
 <Book Series="Excalibur" Number="20" Volume="1988" Year="1990">
 <Database Name="cv" Series="4052" Issue="66344" />
 </Book>
-<Book Series="Black Panther: Panther's Prey" Number="1" Volume="1991" Year="1991">
+<Book Series="Black Panther: Panther&apos;s Prey" Number="1" Volume="1991" Year="1991">
 <Database Name="cv" Series="28441" Issue="175086" />
 </Book>
-<Book Series="Black Panther: Panther's Prey" Number="2" Volume="1991" Year="1991">
+<Book Series="Black Panther: Panther&apos;s Prey" Number="2" Volume="1991" Year="1991">
 <Database Name="cv" Series="28441" Issue="175089" />
 </Book>
-<Book Series="Black Panther: Panther's Prey" Number="3" Volume="1991" Year="1991">
+<Book Series="Black Panther: Panther&apos;s Prey" Number="3" Volume="1991" Year="1991">
 <Database Name="cv" Series="28441" Issue="175090" />
 </Book>
-<Book Series="Black Panther: Panther's Prey" Number="4" Volume="1991" Year="1991">
+<Book Series="Black Panther: Panther&apos;s Prey" Number="4" Volume="1991" Year="1991">
 <Database Name="cv" Series="28441" Issue="175093" />
 </Book>
 <Book Series="Wolverine" Number="24" Volume="1988" Year="1990">
@@ -1443,7 +1437,7 @@
 <Book Series="Daredevil" Number="300" Volume="1964" Year="1992">
 <Database Name="cv" Series="2190" Issue="35256" />
 </Book>
-<Book Series="Marvel Super-Heroes" Number="8" Volume="1990" Year="1991">
+<Book Series="Marvel Super-Heroes" Number="8" Volume="1990" Year="1992">
 <Database Name="cv" Series="4404" Issue="86090" />
 </Book>
 <Book Series="The Sensational She-Hulk" Number="31" Volume="1989" Year="1991">
@@ -2166,11 +2160,11 @@
 <Book Series="X-Men" Number="8" Volume="1991" Year="1992">
 <Database Name="cv" Series="4605" Issue="35692" />
 </Book>
-<Book Series="X-Men" Number="9" Volume="1991" Year="1992">
-<Database Name="cv" Series="4605" Issue="106565" />
-</Book>
 <Book Series="Ghost Rider" Number="26" Volume="1990" Year="1992">
 <Database Name="cv" Series="4397" Issue="66441" />
+</Book>
+<Book Series="X-Men" Number="9" Volume="1991" Year="1992">
+<Database Name="cv" Series="4605" Issue="106565" />
 </Book>
 <Book Series="Ghost Rider" Number="27" Volume="1990" Year="1992">
 <Database Name="cv" Series="4397" Issue="66442" />
