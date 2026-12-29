@@ -879,8 +879,8 @@
 <Book Series="West Coast Avengers" Number="46" Volume="1985" Year="1989">
 <Database Name="cv" Series="3521" Issue="31453" />
 </Book>
-<Book Series="Avengers West Coast" Number="47" Volume="1989" Year="1989">
-<Database Name="cv" Series="18494" Issue="108597" />
+<Book Series="West Coast Avengers" Number="47" Volume="1985" Year="1989">
+<Database Name="cv" Series="3521" Issue="108597" />
 </Book>
 <Book Series="Avengers West Coast" Number="48" Volume="1989" Year="1989">
 <Database Name="cv" Series="18494" Issue="109903" />
