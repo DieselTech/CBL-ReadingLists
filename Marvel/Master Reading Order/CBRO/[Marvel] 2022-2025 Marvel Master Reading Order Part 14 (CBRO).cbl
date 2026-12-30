@@ -126,7 +126,7 @@
 <Book Series="Bishop: War College" Number="5" Volume="2023" Year="2023">
 <Database Name="cv" Series="148091" Issue="993226" />
 </Book>
-<Book Series="Marvel's Voices: Pride " Number="1" Volume="2023" Year="2023">
+<Book Series="Marvel's Voices: Pride" Number="1" Volume="2023" Year="2023">
 <Database Name="cv" Series="151966" Issue="999054" />
 </Book>
 <Book Series="Betsy Braddock: Captain Britain" Number="1" Volume="2023" Year="2023">
@@ -183,7 +183,7 @@
 <Book Series="Immortal X-Men" Number="12" Volume="2022" Year="2023">
 <Database Name="cv" Series="142053" Issue="993232" />
 </Book>
-<Book Series="X-Men: Before The Fall - Heralds of Apocalypse " Number="1" Volume="2023" Year="2023">
+<Book Series="X-Men: Before The Fall - Heralds of Apocalypse" Number="1" Volume="2023" Year="2023">
 <Database Name="cv" Series="151708" Issue="997400" />
 </Book>
 <Book Series="X-Men: Red" Number="13" Volume="2022" Year="2023">
@@ -276,16 +276,16 @@
 <Book Series="Guardians of the Galaxy" Number="5" Volume="2023" Year="2023">
 <Database Name="cv" Series="149391" Issue="1006436" />
 </Book>
-<Book Series="Spider-Man: India " Number="1" Volume="2023" Year="2023">
+<Book Series="Spider-Man: India" Number="1" Volume="2023" Year="2023">
 <Database Name="cv" Series="151261" Issue="994536" />
 </Book>
-<Book Series="Spider-Man: India " Number="2" Volume="2023" Year="2023">
+<Book Series="Spider-Man: India" Number="2" Volume="2023" Year="2023">
 <Database Name="cv" Series="151261" Issue="1003586" />
 </Book>
-<Book Series="Spider-Man: India " Number="3" Volume="2023" Year="2023">
+<Book Series="Spider-Man: India" Number="3" Volume="2023" Year="2023">
 <Database Name="cv" Series="151261" Issue="1010945" />
 </Book>
-<Book Series="Spider-Man: India " Number="4" Volume="2023" Year="2023">
+<Book Series="Spider-Man: India" Number="4" Volume="2023" Year="2023">
 <Database Name="cv" Series="151261" Issue="1018028" />
 </Book>
 <Book Series="Avengers" Number="1" Volume="2023" Year="2023">
@@ -306,16 +306,16 @@
 <Book Series="Avengers" Number="6" Volume="2023" Year="2023">
 <Database Name="cv" Series="150431" Issue="1024041" />
 </Book>
-<Book Series="Groot " Number="1" Volume="2023" Year="2023">
+<Book Series="Groot" Number="1" Volume="2023" Year="2023">
 <Database Name="cv" Series="150030" Issue="987129" />
 </Book>
-<Book Series="Groot " Number="2" Volume="2023" Year="2023">
+<Book Series="Groot" Number="2" Volume="2023" Year="2023">
 <Database Name="cv" Series="150030" Issue="993231" />
 </Book>
-<Book Series="Groot " Number="3" Volume="2023" Year="2023">
+<Book Series="Groot" Number="3" Volume="2023" Year="2023">
 <Database Name="cv" Series="150030" Issue="1000230" />
 </Book>
-<Book Series="Groot " Number="4" Volume="2023" Year="2023">
+<Book Series="Groot" Number="4" Volume="2023" Year="2023">
 <Database Name="cv" Series="150030" Issue="1008948" />
 </Book>
 <Book Series="The Invincible Iron Man" Number="6" Volume="2023" Year="2023">
@@ -393,19 +393,19 @@
 <Book Series="Moon Knight" Number="25" Volume="2021" Year="2023">
 <Database Name="cv" Series="137698" Issue="1000234" />
 </Book>
-<Book Series="Moon Knight: City of the Dead " Number="1" Volume="2023" Year="2023">
+<Book Series="Moon Knight: City of the Dead" Number="1" Volume="2023" Year="2023">
 <Database Name="cv" Series="152316" Issue="1002168" />
 </Book>
-<Book Series="Moon Knight: City of the Dead " Number="2" Volume="2023" Year="2023">
+<Book Series="Moon Knight: City of the Dead" Number="2" Volume="2023" Year="2023">
 <Database Name="cv" Series="152316" Issue="1010051" />
 </Book>
-<Book Series="Moon Knight: City of the Dead " Number="3" Volume="2023" Year="2023">
+<Book Series="Moon Knight: City of the Dead" Number="3" Volume="2023" Year="2023">
 <Database Name="cv" Series="152316" Issue="1018025" />
 </Book>
-<Book Series="Moon Knight: City of the Dead " Number="4" Volume="2023" Year="2023">
+<Book Series="Moon Knight: City of the Dead" Number="4" Volume="2023" Year="2023">
 <Database Name="cv" Series="152316" Issue="1024048" />
 </Book>
-<Book Series="Moon Knight: City of the Dead " Number="5" Volume="2023" Year="2024">
+<Book Series="Moon Knight: City of the Dead" Number="5" Volume="2023" Year="2024">
 <Database Name="cv" Series="152316" Issue="1030789" />
 </Book>
 <Book Series="Moon Knight" Number="26" Volume="2021" Year="2023">
@@ -438,16 +438,16 @@
 <Book Series="Captain Marvel: Dark Tempest" Number="5" Volume="2023" Year="2024">
 <Database Name="cv" Series="151911" Issue="1028626" />
 </Book>
-<Book Series="Ultimate Invasion " Number="1" Volume="2023" Year="2023">
+<Book Series="Ultimate Invasion" Number="1" Volume="2023" Year="2023">
 <Database Name="cv" Series="151520" Issue="996035" />
 </Book>
-<Book Series="Ultimate Invasion " Number="2" Volume="2023" Year="2023">
+<Book Series="Ultimate Invasion" Number="2" Volume="2023" Year="2023">
 <Database Name="cv" Series="151520" Issue="1003590" />
 </Book>
-<Book Series="Ultimate Invasion " Number="3" Volume="2023" Year="2023">
+<Book Series="Ultimate Invasion" Number="3" Volume="2023" Year="2023">
 <Database Name="cv" Series="151520" Issue="1012275" />
 </Book>
-<Book Series="Ultimate Invasion " Number="4" Volume="2023" Year="2023">
+<Book Series="Ultimate Invasion" Number="4" Volume="2023" Year="2023">
 <Database Name="cv" Series="151520" Issue="1018032" />
 </Book>
 <Book Series="Blade" Number="1" Volume="2023" Year="2023">
@@ -501,7 +501,7 @@
 <Book Series="Werewolf by Night" Number="1" Volume="2023" Year="2023">
 <Database Name="cv" Series="153473" Issue="1013502" />
 </Book>
-<Book Series="Thor Annual " Number="1" Volume="2023" Year="2023">
+<Book Series="Thor Annual" Number="1" Volume="2023" Year="2023">
 <Database Name="cv" Series="151913" Issue="998592" />
 </Book>
 <Book Series="The Immortal Thor" Number="1" Volume="2023" Year="2023">
@@ -603,16 +603,16 @@
 <Book Series="Alligator Loki" Number="1" Volume="2023" Year="2023">
 <Database Name="cv" Series="153463" Issue="1013488" />
 </Book>
-<Book Series="Marvel Super Heroes Secret Wars: Battleworld " Number="1" Volume="2024" Year="2024">
+<Book Series="Marvel Super Heroes Secret Wars: Battleworld" Number="1" Volume="2024" Year="2024">
 <Database Name="cv" Series="154834" Issue="1030797" />
 </Book>
-<Book Series="Marvel Super Heroes Secret Wars: Battleworld " Number="2" Volume="2024" Year="2024">
+<Book Series="Marvel Super Heroes Secret Wars: Battleworld" Number="2" Volume="2024" Year="2024">
 <Database Name="cv" Series="154834" Issue="1038388" />
 </Book>
-<Book Series="Marvel Super Heroes Secret Wars: Battleworld " Number="3" Volume="2024" Year="2024">
+<Book Series="Marvel Super Heroes Secret Wars: Battleworld" Number="3" Volume="2024" Year="2024">
 <Database Name="cv" Series="154834" Issue="1042830" />
 </Book>
-<Book Series="Marvel Super Heroes Secret Wars: Battleworld " Number="4" Volume="2024" Year="2024">
+<Book Series="Marvel Super Heroes Secret Wars: Battleworld" Number="4" Volume="2024" Year="2024">
 <Database Name="cv" Series="154834" Issue="1045764" />
 </Book>
 <Book Series="Strange Academy: Miles Morales" Number="1" Volume="2023" Year="2023">
@@ -846,16 +846,16 @@
 <Book Series="Ghost Rider" Number="16" Volume="2022" Year="2023">
 <Database Name="cv" Series="141707" Issue="1003577" />
 </Book>
-<Book Series="Daredevil: Black Armor " Number="1" Volume="2024" Year="2024">
+<Book Series="Daredevil: Black Armor" Number="1" Volume="2024" Year="2024">
 <Database Name="cv" Series="154831" Issue="1030796" />
 </Book>
-<Book Series="Daredevil: Black Armor " Number="2" Volume="2024" Year="2024">
+<Book Series="Daredevil: Black Armor" Number="2" Volume="2024" Year="2024">
 <Database Name="cv" Series="154831" Issue="1035957" />
 </Book>
-<Book Series="Daredevil: Black Armor " Number="3" Volume="2024" Year="2024">
+<Book Series="Daredevil: Black Armor" Number="3" Volume="2024" Year="2024">
 <Database Name="cv" Series="154831" Issue="1042226" />
 </Book>
-<Book Series="Daredevil: Black Armor " Number="4" Volume="2024" Year="2024">
+<Book Series="Daredevil: Black Armor" Number="4" Volume="2024" Year="2024">
 <Database Name="cv" Series="154831" Issue="1044777" />
 </Book>
 <Book Series="The Original X-Men" Number="1" Volume="2024" Year="2024">
@@ -999,7 +999,7 @@
 <Book Series="Carnage" Number="6" Volume="2024" Year="2024">
 <Database Name="cv" Series="154836" Issue="1051120" />
 </Book>
-<Book Series="Timeless " Number="1" Volume="2024" Year="2024">
+<Book Series="Timeless" Number="1" Volume="2024" Year="2024">
 <Database Name="cv" Series="155723" Issue="1038396" />
 </Book>
 <Book Series="White Widow" Number="1" Volume="2024" Year="2024">
@@ -1098,7 +1098,7 @@
 <Book Series="X-Men: Hellfire Gala" Number="1" Volume="2023" Year="2023">
 <Database Name="cv" Series="152567" Issue="1003871" />
 </Book>
-<Book Series="Free Comic Book Day 2023: Avengers/X-Men " Number="1" Volume="2023" Year="2023">
+<Book Series="Free Comic Book Day 2023: Avengers/X-Men" Number="1" Volume="2023" Year="2023">
 <Database Name="cv" Series="150031" Issue="987190" />
 </Book>
 <Book Series="X-Force" Number="43" Volume="2020" Year="2023">
@@ -1125,7 +1125,7 @@
 <Book Series="Realm of X" Number="2" Volume="2023" Year="2023">
 <Database Name="cv" Series="153121" Issue="1018027" />
 </Book>
-<Book Series="Ghost Rider / Wolverine: Weapons of Vengeance – Alpha " Number="1" Volume="2023" Year="2023">
+<Book Series="Ghost Rider / Wolverine: Weapons of Vengeance – Alpha" Number="1" Volume="2023" Year="2023">
 <Database Name="cv" Series="152897" Issue="1006447" />
 </Book>
 <Book Series="Ghost Rider" Number="17" Volume="2022" Year="2023">
@@ -1176,16 +1176,16 @@
 <Book Series="Uncanny Avengers" Number="2" Volume="2023" Year="2023">
 <Database Name="cv" Series="153018" Issue="1014896" />
 </Book>
-<Book Series="Children of the Vault " Number="1" Volume="2023" Year="2023">
+<Book Series="Children of the Vault" Number="1" Volume="2023" Year="2023">
 <Database Name="cv" Series="152893" Issue="1006445" />
 </Book>
-<Book Series="Children of the Vault " Number="2" Volume="2023" Year="2023">
+<Book Series="Children of the Vault" Number="2" Volume="2023" Year="2023">
 <Database Name="cv" Series="152893" Issue="1013492" />
 </Book>
-<Book Series="Children of the Vault " Number="3" Volume="2023" Year="2023">
+<Book Series="Children of the Vault" Number="3" Volume="2023" Year="2023">
 <Database Name="cv" Series="152893" Issue="1025150" />
 </Book>
-<Book Series="Children of the Vault " Number="4" Volume="2023" Year="2024">
+<Book Series="Children of the Vault" Number="4" Volume="2023" Year="2024">
 <Database Name="cv" Series="152893" Issue="1029679" />
 </Book>
 <Book Series="Giant-Size X-Men" Number="1" Volume="2024" Year="2024">
@@ -1380,13 +1380,13 @@
 <Book Series="Astonishing Iceman" Number="2" Volume="2023" Year="2023">
 <Database Name="cv" Series="152649" Issue="1013489" />
 </Book>
-<Book Series="Uncanny Spider-Man " Number="1" Volume="2023" Year="2023">
+<Book Series="Uncanny Spider-Man" Number="1" Volume="2023" Year="2023">
 <Database Name="cv" Series="153606" Issue="1014911" />
 </Book>
-<Book Series="Uncanny Spider-Man " Number="2" Volume="2023" Year="2023">
+<Book Series="Uncanny Spider-Man" Number="2" Volume="2023" Year="2023">
 <Database Name="cv" Series="153606" Issue="1026559" />
 </Book>
-<Book Series="Uncanny Spider-Man " Number="3" Volume="2023" Year="2024">
+<Book Series="Uncanny Spider-Man" Number="3" Volume="2023" Year="2024">
 <Database Name="cv" Series="153606" Issue="1028637" />
 </Book>
 <Book Series="Dark X-Men" Number="4" Volume="2023" Year="2024">
@@ -1407,13 +1407,13 @@
 <Book Series="Astonishing Iceman" Number="5" Volume="2023" Year="2024">
 <Database Name="cv" Series="152649" Issue="1035955" />
 </Book>
-<Book Series="Uncanny Spider-Man " Number="4" Volume="2023" Year="2024">
+<Book Series="Uncanny Spider-Man" Number="4" Volume="2023" Year="2024">
 <Database Name="cv" Series="153606" Issue="1030798" />
 </Book>
 <Book Series="X-Men Blue: Origins" Number="1" Volume="2024" Year="2024">
 <Database Name="cv" Series="154998" Issue="1032224" />
 </Book>
-<Book Series="Uncanny Spider-Man " Number="5" Volume="2023" Year="2024">
+<Book Series="Uncanny Spider-Man" Number="5" Volume="2023" Year="2024">
 <Database Name="cv" Series="153606" Issue="1035970" />
 </Book>
 <Book Series="Uncanny Avengers" Number="3" Volume="2023" Year="2023">
