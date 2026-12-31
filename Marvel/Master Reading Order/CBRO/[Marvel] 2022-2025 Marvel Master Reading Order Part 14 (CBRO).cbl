@@ -1,7 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <ReadingList xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-<Name>[Marvel] Marvel Master Reading Order Part #14 (WEB-CBRO)</Name>
-<NumIssues>633</NumIssues>
+<Name>[Marvel] 2022-2025 Marvel Master Reading Order Part 14 (CBRO)</Name>
+<NumIssues>649</NumIssues>
 <Books>
 <Book Series="Wolverine" Number="26" Volume="2020" Year="2022">
 <Database Name="cv" Series="125121" Issue="952302" />
@@ -318,16 +318,16 @@
 <Book Series="Groot" Number="4" Volume="2023" Year="2023">
 <Database Name="cv" Series="150030" Issue="1008948" />
 </Book>
-<Book Series="The Invincible Iron Man" Number="6" Volume="2022" Year="2023">
+<Book Series="The Invincible Iron Man" Number="6" Volume="2023" Year="2023">
 <Database Name="cv" Series="146873" Issue="988150" />
 </Book>
-<Book Series="The Invincible Iron Man" Number="7" Volume="2022" Year="2023">
+<Book Series="The Invincible Iron Man" Number="7" Volume="2023" Year="2023">
 <Database Name="cv" Series="146873" Issue="993233" />
 </Book>
-<Book Series="Venom" Number="24" Volume="2021" Year="2023">
+<Book Series="Venom" Number="24" Volume="2022" Year="2023">
 <Database Name="cv" Series="140084" Issue="1010056" />
 </Book>
-<Book Series="Venom" Number="25" Volume="2021" Year="2023">
+<Book Series="Venom" Number="25" Volume="2022" Year="2023">
 <Database Name="cv" Series="140084" Issue="1013500" />
 </Book>
 <Book Series="Incredible Hulk" Number="1" Volume="2023" Year="2023">
@@ -540,16 +540,16 @@
 <Book Series="Hallows' Eve: The Big Night" Number="1" Volume="2023" Year="2023">
 <Database Name="cv" Series="154292" Issue="1026547" />
 </Book>
-<Book Series="Fantastic Four" Number="10" Volume="2022" Year="2023">
+<Book Series="Fantastic Four" Number="10" Volume="2023" Year="2023">
 <Database Name="cv" Series="145912" Issue="1004328" />
 </Book>
-<Book Series="Fantastic Four" Number="11" Volume="2022" Year="2023">
+<Book Series="Fantastic Four" Number="11" Volume="2023" Year="2023">
 <Database Name="cv" Series="145912" Issue="1011779" />
 </Book>
-<Book Series="Fantastic Four" Number="12" Volume="2022" Year="2023">
+<Book Series="Fantastic Four" Number="12" Volume="2023" Year="2023">
 <Database Name="cv" Series="145912" Issue="1020534" />
 </Book>
-<Book Series="Fantastic Four" Number="13" Volume="2022" Year="2024">
+<Book Series="Fantastic Four" Number="13" Volume="2023" Year="2024">
 <Database Name="cv" Series="145912" Issue="1029683" />
 </Book>
 <Book Series="Red Goblin" Number="6" Volume="2023" Year="2023">
@@ -624,16 +624,16 @@
 <Book Series="Strange Academy: Amazing Spider-Man" Number="1" Volume="2023" Year="2023">
 <Database Name="cv" Series="153863" Issue="1020542" />
 </Book>
-<Book Series="Miles Morales: Spider-Man" Number="8" Volume="2022" Year="2023">
+<Book Series="Miles Morales: Spider-Man" Number="8" Volume="2023" Year="2023">
 <Database Name="cv" Series="146734" Issue="1000233" />
 </Book>
-<Book Series="Miles Morales: Spider-Man" Number="9" Volume="2022" Year="2023">
+<Book Series="Miles Morales: Spider-Man" Number="9" Volume="2023" Year="2023">
 <Database Name="cv" Series="146734" Issue="1006437" />
 </Book>
-<Book Series="Miles Morales: Spider-Man" Number="10" Volume="2022" Year="2023">
+<Book Series="Miles Morales: Spider-Man" Number="10" Volume="2023" Year="2023">
 <Database Name="cv" Series="146734" Issue="1013496" />
 </Book>
-<Book Series="Miles Morales: Spider-Man" Number="11" Volume="2022" Year="2023">
+<Book Series="Miles Morales: Spider-Man" Number="11" Volume="2023" Year="2023">
 <Database Name="cv" Series="146734" Issue="1025159" />
 </Book>
 <Book Series="Silver Surfer: Rebirth Legacy" Number="1" Volume="2023" Year="2023">
@@ -720,13 +720,13 @@
 <Book Series="Marvel Zombies: Black, White &amp; Blood" Number="4" Volume="2023" Year="2024">
 <Database Name="cv" Series="154293" Issue="1039001" />
 </Book>
-<Book Series="Venom" Number="26" Volume="2021" Year="2023">
+<Book Series="Venom" Number="26" Volume="2022" Year="2023">
 <Database Name="cv" Series="140084" Issue="1024059" />
 </Book>
-<Book Series="Venom" Number="27" Volume="2021" Year="2024">
+<Book Series="Venom" Number="27" Volume="2022" Year="2024">
 <Database Name="cv" Series="140084" Issue="1027603" />
 </Book>
-<Book Series="Venom" Number="28" Volume="2021" Year="2024">
+<Book Series="Venom" Number="28" Volume="2022" Year="2024">
 <Database Name="cv" Series="140084" Issue="1033213" />
 </Book>
 <Book Series="Doctor Strange" Number="7" Volume="2023" Year="2023">
@@ -776,21 +776,6 @@
 </Book>
 <Book Series="Sensational She-Hulk" Number="5" Volume="2023" Year="2024">
 <Database Name="cv" Series="154199" Issue="1043837" />
-</Book>
-<Book Series="Scarlet Witch" Number="6" Volume="2023" Year="2023">
-<Database Name="cv" Series="147226" Issue="1000238" />
-</Book>
-<Book Series="Scarlet Witch" Number="7" Volume="2023" Year="2023">
-<Database Name="cv" Series="147226" Issue="1004334" />
-</Book>
-<Book Series="Scarlet Witch" Number="8" Volume="2023" Year="2023">
-<Database Name="cv" Series="147226" Issue="1011783" />
-</Book>
-<Book Series="Scarlet Witch" Number="9" Volume="2023" Year="2023">
-<Database Name="cv" Series="147226" Issue="1025162" />
-</Book>
-<Book Series="Scarlet Witch" Number="10" Volume="2023" Year="2024">
-<Database Name="cv" Series="147226" Issue="1027599" />
 </Book>
 <Book Series="It's Jeff" Number="1" Volume="2023" Year="2023">
 <Database Name="cv" Series="149052" Issue="979427" />
@@ -996,19 +981,19 @@
 <Book Series="Carnage" Number="4" Volume="2024" Year="2024">
 <Database Name="cv" Series="154836" Issue="1046264" />
 </Book>
-<Book Series="Venom" Number="29" Volume="2021" Year="2024">
+<Book Series="Venom" Number="29" Volume="2022" Year="2024">
 <Database Name="cv" Series="140084" Issue="1038981" />
 </Book>
-<Book Series="Venom" Number="30" Volume="2021" Year="2024">
+<Book Series="Venom" Number="30" Volume="2022" Year="2024">
 <Database Name="cv" Series="140084" Issue="1043842" />
 </Book>
-<Book Series="Venom" Number="31" Volume="2021" Year="2024">
+<Book Series="Venom" Number="31" Volume="2022" Year="2024">
 <Database Name="cv" Series="140084" Issue="1047093" />
 </Book>
 <Book Series="Carnage" Number="5" Volume="2024" Year="2024">
 <Database Name="cv" Series="154836" Issue="1047945" />
 </Book>
-<Book Series="Venom" Number="32" Volume="2021" Year="2024">
+<Book Series="Venom" Number="32" Volume="2022" Year="2024">
 <Database Name="cv" Series="140084" Issue="1050578" />
 </Book>
 <Book Series="Carnage" Number="6" Volume="2024" Year="2024">
@@ -1080,13 +1065,13 @@
 <Book Series="Night Thrasher" Number="4" Volume="2024" Year="2024">
 <Database Name="cv" Series="156819" Issue="1057007" />
 </Book>
-<Book Series="Fantastic Four" Number="14" Volume="2022" Year="2024">
+<Book Series="Fantastic Four" Number="14" Volume="2023" Year="2024">
 <Database Name="cv" Series="145912" Issue="1033203" />
 </Book>
-<Book Series="Fantastic Four" Number="15" Volume="2022" Year="2024">
+<Book Series="Fantastic Four" Number="15" Volume="2023" Year="2024">
 <Database Name="cv" Series="145912" Issue="1038986" />
 </Book>
-<Book Series="Fantastic Four" Number="16" Volume="2022" Year="2024">
+<Book Series="Fantastic Four" Number="16" Volume="2023" Year="2024">
 <Database Name="cv" Series="145912" Issue="1040939" />
 </Book>
 <Book Series="Marvel's Voices: The Avengers" Number="1" Volume="2024" Year="2024">
@@ -1119,10 +1104,10 @@
 <Book Series="X-Force" Number="43" Volume="2020" Year="2023">
 <Database Name="cv" Series="122668" Issue="1010057" />
 </Book>
-<Book Series="The Invincible Iron Man" Number="8" Volume="2022" Year="2023">
+<Book Series="The Invincible Iron Man" Number="8" Volume="2023" Year="2023">
 <Database Name="cv" Series="146873" Issue="1003582" />
 </Book>
-<Book Series="The Invincible Iron Man" Number="9" Volume="2022" Year="2023">
+<Book Series="The Invincible Iron Man" Number="9" Volume="2023" Year="2023">
 <Database Name="cv" Series="146873" Issue="1010048" />
 </Book>
 <Book Series="Marvel's Voices: X-Men" Number="1" Volume="2023" Year="2023">
@@ -1154,6 +1139,21 @@
 </Book>
 <Book Series="X-Men" Number="25" Volume="2021" Year="2023">
 <Database Name="cv" Series="137402" Issue="1004347" />
+</Book>
+<Book Series="Scarlet Witch" Number="6" Volume="2023" Year="2023">
+<Database Name="cv" Series="147226" Issue="1000238" />
+</Book>
+<Book Series="Scarlet Witch" Number="7" Volume="2023" Year="2023">
+<Database Name="cv" Series="147226" Issue="1004334" />
+</Book>
+<Book Series="Scarlet Witch" Number="8" Volume="2023" Year="2023">
+<Database Name="cv" Series="147226" Issue="1011783" />
+</Book>
+<Book Series="Scarlet Witch" Number="9" Volume="2023" Year="2023">
+<Database Name="cv" Series="147226" Issue="1025162" />
+</Book>
+<Book Series="Scarlet Witch" Number="10" Volume="2023" Year="2024">
+<Database Name="cv" Series="147226" Issue="1027599" />
 </Book>
 <Book Series="The Amazing Spider-Man" Number="31" Volume="2022" Year="2023">
 <Database Name="cv" Series="142577" Issue="1006196" />
@@ -1194,7 +1194,7 @@
 <Book Series="X-Men" Number="26" Volume="2021" Year="2023">
 <Database Name="cv" Series="137402" Issue="1011788" />
 </Book>
-<Book Series="The Invincible Iron Man" Number="10" Volume="2022" Year="2023">
+<Book Series="The Invincible Iron Man" Number="10" Volume="2023" Year="2023">
 <Database Name="cv" Series="146873" Issue="1018021" />
 </Book>
 <Book Series="Ms. Marvel: The New Mutant" Number="1" Volume="2023" Year="2023">
@@ -1209,10 +1209,10 @@
 <Book Series="Ms. Marvel: The New Mutant" Number="4" Volume="2023" Year="2024">
 <Database Name="cv" Series="153238" Issue="1031695" />
 </Book>
-<Book Series="The Invincible Iron Man" Number="11" Volume="2022" Year="2023">
+<Book Series="The Invincible Iron Man" Number="11" Volume="2023" Year="2023">
 <Database Name="cv" Series="146873" Issue="1025158" />
 </Book>
-<Book Series="The Invincible Iron Man" Number="12" Volume="2022" Year="2024">
+<Book Series="The Invincible Iron Man" Number="12" Volume="2023" Year="2024">
 <Database Name="cv" Series="146873" Issue="1030786" />
 </Book>
 <Book Series="Alpha Flight" Number="1" Volume="2023" Year="2023">
@@ -1245,10 +1245,10 @@
 <Book Series="The Amazing Spider-Man" Number="36" Volume="2022" Year="2023">
 <Database Name="cv" Series="142577" Issue="1026543" />
 </Book>
-<Book Series="Miles Morales: Spider-Man" Number="18" Volume="2022" Year="2024">
+<Book Series="Miles Morales: Spider-Man" Number="18" Volume="2023" Year="2024">
 <Database Name="cv" Series="146734" Issue="1049276" />
 </Book>
-<Book Series="Miles Morales: Spider-Man" Number="19" Volume="2022" Year="2024">
+<Book Series="Miles Morales: Spider-Man" Number="19" Volume="2023" Year="2024">
 <Database Name="cv" Series="146734" Issue="1051497" />
 </Book>
 <Book Series="The Amazing Spider-Man" Number="45" Volume="2022" Year="2024">
@@ -1395,7 +1395,7 @@
 <Book Series="Dark X-Men" Number="5" Volume="2023" Year="2024">
 <Database Name="cv" Series="153023" Issue="1034337" />
 </Book>
-<Book Series="The Invincible Iron Man" Number="13" Volume="2022" Year="2024">
+<Book Series="The Invincible Iron Man" Number="13" Volume="2023" Year="2024">
 <Database Name="cv" Series="146873" Issue="1033204" />
 </Book>
 <Book Series="Astonishing Iceman" Number="3" Volume="2023" Year="2023">
@@ -1482,10 +1482,10 @@
 <Book Series="X-Men" Number="30" Volume="2021" Year="2024">
 <Database Name="cv" Series="137402" Issue="1040949" />
 </Book>
-<Book Series="The Invincible Iron Man" Number="14" Volume="2022" Year="2024">
+<Book Series="The Invincible Iron Man" Number="14" Volume="2023" Year="2024">
 <Database Name="cv" Series="146873" Issue="1040941" />
 </Book>
-<Book Series="The Invincible Iron Man" Number="15" Volume="2022" Year="2024">
+<Book Series="The Invincible Iron Man" Number="15" Volume="2023" Year="2024">
 <Database Name="cv" Series="146873" Issue="1046268" />
 </Book>
 <Book Series="Avengers" Number="12" Volume="2023" Year="2024">
@@ -1506,7 +1506,7 @@
 <Book Series="X-Men" Number="32" Volume="2021" Year="2024">
 <Database Name="cv" Series="137402" Issue="1047095" />
 </Book>
-<Book Series="The Invincible Iron Man" Number="16" Volume="2022" Year="2024">
+<Book Series="The Invincible Iron Man" Number="16" Volume="2023" Year="2024">
 <Database Name="cv" Series="146873" Issue="1048667" />
 </Book>
 <Book Series="Resurrection of Magneto" Number="4" Volume="2024" Year="2024">
@@ -1515,10 +1515,10 @@
 <Book Series="Fall of the House of X" Number="3" Volume="2024" Year="2024">
 <Database Name="cv" Series="155874" Issue="1047947" />
 </Book>
-<Book Series="The Invincible Iron Man" Number="17" Volume="2022" Year="2024">
+<Book Series="The Invincible Iron Man" Number="17" Volume="2023" Year="2024">
 <Database Name="cv" Series="146873" Issue="1051124" />
 </Book>
-<Book Series="The Invincible Iron Man" Number="18" Volume="2022" Year="2024">
+<Book Series="The Invincible Iron Man" Number="18" Volume="2023" Year="2024">
 <Database Name="cv" Series="146873" Issue="1053541" />
 </Book>
 <Book Series="X-Men" Number="33" Volume="2021" Year="2024">
@@ -1761,7 +1761,7 @@
 <Book Series="Fall of the House of X" Number="5" Volume="2024" Year="2024">
 <Database Name="cv" Series="155874" Issue="1056203" />
 </Book>
-<Book Series="The Invincible Iron Man" Number="19" Volume="2022" Year="2024">
+<Book Series="The Invincible Iron Man" Number="19" Volume="2023" Year="2024">
 <Database Name="cv" Series="146873" Issue="1060170" />
 </Book>
 <Book Series="Rise of the Powers of X" Number="5" Volume="2024" Year="2024">
@@ -1770,7 +1770,7 @@
 <Book Series="X-Men" Number="35" Volume="2021" Year="2024">
 <Database Name="cv" Series="137402" Issue="1058720" />
 </Book>
-<Book Series="The Invincible Iron Man" Number="20" Volume="2022" Year="2024">
+<Book Series="The Invincible Iron Man" Number="20" Volume="2023" Year="2024">
 <Database Name="cv" Series="146873" Issue="1063231" />
 </Book>
 <Book Series="Ghost Rider: Final Vengeance" Number="1" Volume="2024" Year="2024">
@@ -1833,16 +1833,61 @@
 <Book Series="X-Men: The Wedding Special" Number="1" Volume="2024" Year="2024">
 <Database Name="cv" Series="158299" Issue="1057019" />
 </Book>
-<Book Series="Fantastic Four" Number="17" Volume="2022" Year="2024">
+<Book Series="The Spectacular Spider-Men" Number="1" Volume="2024" Year="2024">
+<Database Name="cv" Series="157126" Issue="1047088" />
+</Book>
+<Book Series="The Spectacular Spider-Men" Number="2" Volume="2024" Year="2024">
+<Database Name="cv" Series="157126" Issue="1051499" />
+</Book>
+<Book Series="The Spectacular Spider-Men" Number="3" Volume="2024" Year="2024">
+<Database Name="cv" Series="157126" Issue="1056209" />
+</Book>
+<Book Series="The Spectacular Spider-Men" Number="4" Volume="2024" Year="2024">
+<Database Name="cv" Series="157126" Issue="1060858" />
+</Book>
+<Book Series="The Spectacular Spider-Men" Number="5" Volume="2024" Year="2024">
+<Database Name="cv" Series="157126" Issue="1063236" />
+</Book>
+<Book Series="The Spectacular Spider-Men" Number="6" Volume="2024" Year="2024">
+<Database Name="cv" Series="157126" Issue="1066302" />
+</Book>
+<Book Series="The Spectacular Spider-Men" Number="7" Volume="2024" Year="2024">
+<Database Name="cv" Series="157126" Issue="1068659" />
+</Book>
+<Book Series="The Spectacular Spider-Men" Number="8" Volume="2024" Year="2024">
+<Database Name="cv" Series="157126" Issue="1073889" />
+</Book>
+<Book Series="The Spectacular Spider-Men" Number="9" Volume="2024" Year="2025">
+<Database Name="cv" Series="157126" Issue="1077645" />
+</Book>
+<Book Series="The Spectacular Spider-Men" Number="10" Volume="2024" Year="2025">
+<Database Name="cv" Series="157126" Issue="1083734" />
+</Book>
+<Book Series="The Spectacular Spider-Men" Number="11" Volume="2024" Year="2025">
+<Database Name="cv" Series="157126" Issue="1088574" />
+</Book>
+<Book Series="The Spectacular Spider-Men" Number="12" Volume="2024" Year="2025">
+<Database Name="cv" Series="157126" Issue="1094614" />
+</Book>
+<Book Series="The Spectacular Spider-Men" Number="13" Volume="2024" Year="2025">
+<Database Name="cv" Series="157126" Issue="1097723" />
+</Book>
+<Book Series="The Spectacular Spider-Men" Number="14" Volume="2024" Year="2025">
+<Database Name="cv" Series="157126" Issue="1104106" />
+</Book>
+<Book Series="The Spectacular Spider-Men" Number="15" Volume="2024" Year="2025">
+<Database Name="cv" Series="157126" Issue="1109658" />
+</Book>
+<Book Series="Fantastic Four" Number="17" Volume="2023" Year="2024">
 <Database Name="cv" Series="145912" Issue="1043836" />
 </Book>
-<Book Series="Fantastic Four" Number="18" Volume="2022" Year="2024">
+<Book Series="Fantastic Four" Number="18" Volume="2023" Year="2024">
 <Database Name="cv" Series="145912" Issue="1048666" />
 </Book>
-<Book Series="Fantastic Four" Number="19" Volume="2022" Year="2024">
+<Book Series="Fantastic Four" Number="19" Volume="2023" Year="2024">
 <Database Name="cv" Series="145912" Issue="1051122" />
 </Book>
-<Book Series="Fantastic Four" Number="20" Volume="2022" Year="2024">
+<Book Series="Fantastic Four" Number="20" Volume="2023" Year="2024">
 <Database Name="cv" Series="145912" Issue="1054378" />
 </Book>
 <Book Series="Vengeance of the Moon Knight" Number="1" Volume="2024" Year="2024">
@@ -1857,7 +1902,7 @@
 <Book Series="Vengeance of the Moon Knight" Number="4" Volume="2024" Year="2024">
 <Database Name="cv" Series="155872" Issue="1050577" />
 </Book>
-<Book Series="Miles Morales: Spider-Man" Number="20" Volume="2022" Year="2024">
+<Book Series="Miles Morales: Spider-Man" Number="20" Volume="2023" Year="2024">
 <Database Name="cv" Series="146734" Issue="1055027" />
 </Book>
 <Book Series="Vengeance of the Moon Knight" Number="8" Volume="2024" Year="2024">
@@ -1877,6 +1922,9 @@
 </Book>
 <Book Series="Thanos Annual" Number="1" Volume="2024" Year="2024">
 <Database Name="cv" Series="158598" Issue="1060862" />
+</Book>
+<Book Series="Miles Morales: Spider-Man Annual" Number="1" Volume="2024" Year="2024">
+<Database Name="cv" Series="159323" Issue="1067243" />
 </Book>
 <Book Series="The Immortal Thor Annual" Number="1" Volume="2024" Year="2024">
 <Database Name="cv" Series="158867" Issue="1063229" />
