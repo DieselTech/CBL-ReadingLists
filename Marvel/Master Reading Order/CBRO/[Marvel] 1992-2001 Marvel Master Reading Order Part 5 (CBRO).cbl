@@ -1,7 +1,7 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <ReadingList xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-<Name>[Marvel] Marvel Master Reading Order Part #05 (WEB-CBRO)</Name>
-<NumIssues>794</NumIssues>
+<Name>[Marvel] 1992-2001 Marvel Master Reading Order Part 5 (CBRO)</Name>
+<NumIssues>790</NumIssues>
 <Books>
 <Book Series="Doctor Strange, Sorcerer Supreme" Number="48" Volume="1988" Year="1992">
 <Database Name="cv" Series="4049" Issue="139653" />
@@ -945,9 +945,6 @@
 <Book Series="Thor" Number="494" Volume="1966" Year="1996">
 <Database Name="cv" Series="2294" Issue="42020" />
 </Book>
-<Book Series="Daredevil: Cage Match" Number="1" Volume="2010" Year="2010">
-<Database Name="cv" Series="33122" Issue="213800" />
-</Book>
 <Book Series="Punisher Kills the Marvel Universe" Number="1" Volume="1995" Year="1995">
 <Database Name="cv" Series="18681" Issue="110386" />
 </Book>
@@ -1431,9 +1428,6 @@
 <Book Series="Deadpool" Number="7" Volume="1997" Year="1997">
 <Database Name="cv" Series="6000" Issue="44005" />
 </Book>
-<Book Series="Daredevil / Deadpool '97" Number="1" Volume="1997" Year="1997">
-<Database Name="cv" Series="26448" Issue="157856" />
-</Book>
 <Book Series="Deadpool" Number="8" Volume="1997" Year="1997">
 <Database Name="cv" Series="6000" Issue="44118" />
 </Book>
@@ -1872,9 +1866,6 @@
 <Book Series="Quicksilver" Number="12" Volume="1997" Year="1998">
 <Database Name="cv" Series="6013" Issue="45393" />
 </Book>
-<Book Series="Heroes for Hire / Quicksilver '98" Number="1" Volume="1998" Year="1998">
-<Database Name="cv" Series="19807" Issue="118824" />
-</Book>
 <Book Series="Deadpool" Number="18" Volume="1997" Year="1998">
 <Database Name="cv" Series="6000" Issue="45144" />
 </Book>
@@ -2004,40 +1995,40 @@
 <Book Series="Heroes for Hire" Number="19" Volume="1997" Year="1999">
 <Database Name="cv" Series="6003" Issue="45633" />
 </Book>
-<Book Series="Avengers Forever" Number="1" Volume="1998" Year="1998">
+<Book Series="Avengers: Forever" Number="1" Volume="1998" Year="1998">
 <Database Name="cv" Series="11015" Issue="96135" />
 </Book>
-<Book Series="Avengers Forever" Number="2" Volume="1998" Year="1999">
+<Book Series="Avengers: Forever" Number="2" Volume="1998" Year="1999">
 <Database Name="cv" Series="11015" Issue="96136" />
 </Book>
-<Book Series="Avengers Forever" Number="3" Volume="1998" Year="1999">
+<Book Series="Avengers: Forever" Number="3" Volume="1998" Year="1999">
 <Database Name="cv" Series="11015" Issue="96137" />
 </Book>
-<Book Series="Avengers Forever" Number="4" Volume="1998" Year="1999">
+<Book Series="Avengers: Forever" Number="4" Volume="1998" Year="1999">
 <Database Name="cv" Series="11015" Issue="96138" />
 </Book>
-<Book Series="Avengers Forever" Number="5" Volume="1998" Year="1999">
+<Book Series="Avengers: Forever" Number="5" Volume="1998" Year="1999">
 <Database Name="cv" Series="11015" Issue="96139" />
 </Book>
-<Book Series="Avengers Forever" Number="6" Volume="1998" Year="1999">
+<Book Series="Avengers: Forever" Number="6" Volume="1998" Year="1999">
 <Database Name="cv" Series="11015" Issue="96140" />
 </Book>
-<Book Series="Avengers Forever" Number="7" Volume="1998" Year="1999">
+<Book Series="Avengers: Forever" Number="7" Volume="1998" Year="1999">
 <Database Name="cv" Series="11015" Issue="96141" />
 </Book>
-<Book Series="Avengers Forever" Number="8" Volume="1998" Year="1999">
+<Book Series="Avengers: Forever" Number="8" Volume="1998" Year="1999">
 <Database Name="cv" Series="11015" Issue="96142" />
 </Book>
-<Book Series="Avengers Forever" Number="9" Volume="1998" Year="1999">
+<Book Series="Avengers: Forever" Number="9" Volume="1998" Year="1999">
 <Database Name="cv" Series="11015" Issue="96143" />
 </Book>
-<Book Series="Avengers Forever" Number="10" Volume="1998" Year="1999">
+<Book Series="Avengers: Forever" Number="10" Volume="1998" Year="1999">
 <Database Name="cv" Series="11015" Issue="96144" />
 </Book>
-<Book Series="Avengers Forever" Number="11" Volume="1998" Year="1999">
+<Book Series="Avengers: Forever" Number="11" Volume="1998" Year="1999">
 <Database Name="cv" Series="11015" Issue="96145" />
 </Book>
-<Book Series="Avengers Forever" Number="12" Volume="1998" Year="2000">
+<Book Series="Avengers: Forever" Number="12" Volume="1998" Year="2000">
 <Database Name="cv" Series="11015" Issue="96146" />
 </Book>
 <Book Series="Wolverine" Number="129" Volume="1988" Year="1998">
@@ -2333,9 +2324,6 @@
 </Book>
 <Book Series="Thor" Number="21" Volume="1998" Year="2000">
 <Database Name="cv" Series="6226" Issue="127576" />
-</Book>
-<Book Series="Thor 2000" Number="1" Volume="2000" Year="2000">
-<Database Name="cv" Series="60449" Issue="159025" />
 </Book>
 <Book Series="Thor" Number="22" Volume="1998" Year="2000">
 <Database Name="cv" Series="6226" Issue="75668" />

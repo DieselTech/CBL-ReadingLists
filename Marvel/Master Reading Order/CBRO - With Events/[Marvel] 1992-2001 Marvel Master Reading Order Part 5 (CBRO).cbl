@@ -1,7 +1,7 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <ReadingList xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-<Name>[Marvel] Marvel Master Reading Order Part #05 (WEB-CBRO)</Name>
-<NumIssues>1827</NumIssues>
+<Name>[Marvel] 1992-2001 Marvel Master Reading Order Part 5 (CBRO)</Name>
+<NumIssues>1820</NumIssues>
 <Books>
 <Book Series="Doctor Strange, Sorcerer Supreme" Number="48" Volume="1988" Year="1992">
 <Database Name="cv" Series="4049" Issue="139653" />
@@ -45,6 +45,7 @@
 <Book Series="Cage" Number="14" Volume="1992" Year="1993">
 <Database Name="cv" Series="4779" Issue="101650" />
 </Book>
+    <!-- Event For Love Nor Money starts -->
 <Book Series="Terror Inc." Number="11" Volume="1992" Year="1993">
 <Database Name="cv" Series="4814" Issue="37143" />
 </Book>
@@ -63,6 +64,7 @@
 <Book Series="Silver Sable and the Wild Pack" Number="14" Volume="1992" Year="1993">
 <Database Name="cv" Series="4810" Issue="68453" />
 </Book>
+    <!-- Event For Love Nor Money ends -->
 <Book Series="Wolverine" Number="69" Volume="1988" Year="1993">
 <Database Name="cv" Series="4250" Issue="37260" />
 </Book>
@@ -84,6 +86,7 @@
 <Book Series="The Spectacular Spider-Man" Number="200" Volume="1976" Year="1993">
 <Database Name="cv" Series="2870" Issue="65594" />
 </Book>
+    <!-- Event Maximum Carnage starts -->
 <Book Series="Spider-Man Unlimited" Number="1" Volume="1993" Year="1993">
 <Database Name="cv" Series="5048" Issue="57288" />
 </Book>
@@ -126,6 +129,8 @@
 <Book Series="Spider-Man Unlimited" Number="2" Volume="1993" Year="1993">
 <Database Name="cv" Series="5048" Issue="57289" />
 </Book>
+    <!-- Event Maximum Carnage ends -->
+    <!-- Event Infinity Crusade starts -->
 <Book Series="The Infinity Crusade" Number="1" Volume="1993" Year="1993">
 <Database Name="cv" Series="5019" Issue="108552" />
 </Book>
@@ -267,6 +272,8 @@
 <Book Series="The Mighty Thor" Number="467" Volume="1989" Year="1993">
 <Database Name="cv" Series="61213" Issue="122266" />
 </Book>
+    <!-- Event Infinity Crusade ends -->
+    <!-- Event Blood and Thunder starts -->
 <Book Series="The Mighty Thor" Number="468" Volume="1989" Year="1993">
 <Database Name="cv" Series="61213" Issue="38108" />
 </Book>
@@ -306,6 +313,7 @@
 <Book Series="The Mighty Thor" Number="471" Volume="1989" Year="1994">
 <Database Name="cv" Series="61213" Issue="38663" />
 </Book>
+    <!-- Event Blood and Thunder ends -->
 <Book Series="X-Force" Number="19" Volume="1991" Year="1993">
 <Database Name="cv" Series="4604" Issue="36874" />
 </Book>
@@ -375,6 +383,7 @@
 <Book Series="The Uncanny X-Men" Number="303" Volume="1981" Year="1993">
 <Database Name="cv" Series="3092" Issue="37689" />
 </Book>
+    <!-- Event Fatal Attractions starts -->
 <Book Series="X-Factor" Number="92" Volume="1986" Year="1993">
 <Database Name="cv" Series="3657" Issue="37532" />
 </Book>
@@ -393,9 +402,11 @@
 <Book Series="Excalibur" Number="71" Volume="1988" Year="1993">
 <Database Name="cv" Series="4052" Issue="66360" />
 </Book>
+    <!-- Event Fatal Attractions ends -->
 <Book Series="X-Men Unlimited" Number="2" Volume="1993" Year="1993">
 <Database Name="cv" Series="5066" Issue="37814" />
 </Book>
+    <!-- Event Bloodties starts -->
 <Book Series="The Avengers" Number="368" Volume="1963" Year="1993">
 <Database Name="cv" Series="2128" Issue="38090" />
 </Book>
@@ -411,6 +422,7 @@
 <Book Series="The Avengers" Number="369" Volume="1963" Year="1993">
 <Database Name="cv" Series="2128" Issue="38246" />
 </Book>
+    <!-- Event Bloodties ends -->
 <Book Series="The Uncanny X-Men" Number="309" Volume="1981" Year="1994">
 <Database Name="cv" Series="3092" Issue="38683" />
 </Book>
@@ -441,6 +453,7 @@
 <Book Series="Deadpool" Number="4" Volume="1993" Year="1993">
 <Database Name="cv" Series="5003" Issue="38095" />
 </Book>
+    <!-- Event Marvel 2099 starts -->
 <Book Series="Spider-Man 2099" Number="1" Volume="1992" Year="1992">
 <Database Name="cv" Series="18354" Issue="107620" />
 </Book>
@@ -459,14 +472,11 @@
 <Book Series="Ravage 2099" Number="1" Volume="1992" Year="1992">
 <Database Name="cv" Series="18470" Issue="108429" />
 </Book>
-<Book Series="Ravage 2099" Number="2" Volume="1992" Year="1993">
-<Database Name="cv" Series="18470" Issue="118093" />
-</Book>
-<Book Series="Ravage 2099" Number="3" Volume="1992" Year="1993">
-<Database Name="cv" Series="18470" Issue="113890" />
-</Book>
-<Book Series="The Punisher 2099" Number="1" Volume="1993" Year="1993">
+<Book Series="Punisher 2099" Number="1" Volume="1993" Year="1993">
 <Database Name="cv" Series="18467" Issue="108383" />
+</Book>
+<Book Series="Punisher 2099" Number="2" Volume="1993" Year="1993">
+<Database Name="cv" Series="18467" Issue="108430" />
 </Book>
 <Book Series="Spider-Man 2099" Number="4" Volume="1992" Year="1993">
 <Database Name="cv" Series="18354" Issue="108720" />
@@ -486,20 +496,23 @@
 <Book Series="Spider-Man 2099" Number="9" Volume="1992" Year="1993">
 <Database Name="cv" Series="18354" Issue="108721" />
 </Book>
+<Book Series="Spider-Man 2099" Number="10" Volume="1992" Year="1993">
+<Database Name="cv" Series="18354" Issue="108713" />
+</Book>
 <Book Series="Doom 2099" Number="3" Volume="1993" Year="1993">
 <Database Name="cv" Series="18445" Issue="111027" />
 </Book>
 <Book Series="Doom 2099" Number="4" Volume="1993" Year="1993">
 <Database Name="cv" Series="18445" Issue="111028" />
 </Book>
-<Book Series="The Punisher 2099" Number="2" Volume="1993" Year="1993">
-<Database Name="cv" Series="18467" Issue="108430" />
-</Book>
-<Book Series="The Punisher 2099" Number="3" Volume="1993" Year="1993">
+<Book Series="Punisher 2099" Number="3" Volume="1993" Year="1993">
 <Database Name="cv" Series="18467" Issue="108432" />
 </Book>
-<Book Series="The Punisher 2099" Number="4" Volume="1993" Year="1993">
-<Database Name="cv" Series="18467" Issue="108433" />
+<Book Series="Ravage 2099" Number="2" Volume="1992" Year="1993">
+<Database Name="cv" Series="18470" Issue="118093" />
+</Book>
+<Book Series="Ravage 2099" Number="3" Volume="1992" Year="1993">
+<Database Name="cv" Series="18470" Issue="113890" />
 </Book>
 <Book Series="Ravage 2099" Number="4" Volume="1992" Year="1993">
 <Database Name="cv" Series="18470" Issue="113891" />
@@ -516,16 +529,16 @@
 <Book Series="Ravage 2099" Number="8" Volume="1992" Year="1993">
 <Database Name="cv" Series="18470" Issue="113892" />
 </Book>
-<Book Series="Spider-Man 2099" Number="10" Volume="1992" Year="1993">
-<Database Name="cv" Series="18354" Issue="108713" />
-</Book>
 <Book Series="2099 Unlimited" Number="1" Volume="1993" Year="1993">
 <Database Name="cv" Series="18463" Issue="108378" />
 </Book>
-<Book Series="The Punisher 2099" Number="5" Volume="1993" Year="1993">
+<Book Series="Punisher 2099" Number="4" Volume="1993" Year="1993">
+<Database Name="cv" Series="18467" Issue="108433" />
+</Book>
+<Book Series="Punisher 2099" Number="5" Volume="1993" Year="1993">
 <Database Name="cv" Series="18467" Issue="108434" />
 </Book>
-<Book Series="The Punisher 2099" Number="6" Volume="1993" Year="1993">
+<Book Series="Punisher 2099" Number="6" Volume="1993" Year="1993">
 <Database Name="cv" Series="18467" Issue="108435" />
 </Book>
 <Book Series="Doom 2099" Number="5" Volume="1993" Year="1993">
@@ -543,32 +556,20 @@
 <Book Series="Doom 2099" Number="9" Volume="1993" Year="1993">
 <Database Name="cv" Series="18445" Issue="113912" />
 </Book>
-<Book Series="Ravage 2099" Number="9" Volume="1992" Year="1993">
-<Database Name="cv" Series="18470" Issue="118096" />
-</Book>
-<Book Series="Ravage 2099" Number="10" Volume="1992" Year="1993">
-<Database Name="cv" Series="18470" Issue="134414" />
-</Book>
-<Book Series="Ravage 2099" Number="11" Volume="1992" Year="1993">
-<Database Name="cv" Series="18470" Issue="134415" />
-</Book>
-<Book Series="Spider-Man 2099" Number="11" Volume="1992" Year="1993">
-<Database Name="cv" Series="18354" Issue="108714" />
+<Book Series="Doom 2099" Number="10" Volume="1993" Year="1993">
+<Database Name="cv" Series="18445" Issue="113913" />
 </Book>
 <Book Series="2099 Unlimited" Number="2" Volume="1993" Year="1993">
 <Database Name="cv" Series="18463" Issue="108755" />
 </Book>
-<Book Series="The Punisher 2099" Number="7" Volume="1993" Year="1993">
+<Book Series="Punisher 2099" Number="7" Volume="1993" Year="1993">
 <Database Name="cv" Series="18467" Issue="108436" />
 </Book>
-<Book Series="The Punisher 2099" Number="8" Volume="1993" Year="1993">
+<Book Series="Punisher 2099" Number="8" Volume="1993" Year="1993">
 <Database Name="cv" Series="18467" Issue="108437" />
 </Book>
-<Book Series="The Punisher 2099" Number="9" Volume="1993" Year="1993">
+<Book Series="Punisher 2099" Number="9" Volume="1993" Year="1993">
 <Database Name="cv" Series="18467" Issue="108438" />
-</Book>
-<Book Series="Doom 2099" Number="10" Volume="1993" Year="1993">
-<Database Name="cv" Series="18445" Issue="113913" />
 </Book>
 <Book Series="X-Men 2099" Number="1" Volume="1993" Year="1993">
 <Database Name="cv" Series="18073" Issue="105839" />
@@ -579,6 +580,9 @@
 <Book Series="X-Men 2099" Number="3" Volume="1993" Year="1993">
 <Database Name="cv" Series="18073" Issue="106391" />
 </Book>
+<Book Series="Spider-Man 2099" Number="11" Volume="1992" Year="1993">
+<Database Name="cv" Series="18354" Issue="108714" />
+</Book>
 <Book Series="Spider-Man 2099" Number="12" Volume="1992" Year="1993">
 <Database Name="cv" Series="18354" Issue="108715" />
 </Book>
@@ -587,6 +591,18 @@
 </Book>
 <Book Series="Spider-Man 2099" Number="14" Volume="1992" Year="1993">
 <Database Name="cv" Series="18354" Issue="108717" />
+</Book>
+<Book Series="Ravage 2099" Number="9" Volume="1992" Year="1993">
+<Database Name="cv" Series="18470" Issue="118096" />
+</Book>
+<Book Series="Ravage 2099" Number="10" Volume="1992" Year="1993">
+<Database Name="cv" Series="18470" Issue="134414" />
+</Book>
+<Book Series="Ravage 2099" Number="11" Volume="1992" Year="1993">
+<Database Name="cv" Series="18470" Issue="134415" />
+</Book>
+<Book Series="2099 Unlimited" Number="3" Volume="1993" Year="1994">
+<Database Name="cv" Series="18463" Issue="108780" />
 </Book>
 <Book Series="Doom 2099" Number="11" Volume="1993" Year="1993">
 <Database Name="cv" Series="18445" Issue="134478" />
@@ -597,11 +613,8 @@
 <Book Series="Doom 2099" Number="13" Volume="1993" Year="1994">
 <Database Name="cv" Series="18445" Issue="134485" />
 </Book>
-<Book Series="2099 Unlimited" Number="3" Volume="1993" Year="1994">
-<Database Name="cv" Series="18463" Issue="108780" />
-</Book>
-<Book Series="The Punisher 2099" Number="10" Volume="1993" Year="1993">
-<Database Name="cv" Series="18467" Issue="108439" />
+<Book Series="X-Men 2099" Number="4" Volume="1993" Year="1994">
+<Database Name="cv" Series="18073" Issue="108297" />
 </Book>
 <Book Series="Ravage 2099" Number="12" Volume="1992" Year="1993">
 <Database Name="cv" Series="18470" Issue="113894" />
@@ -609,17 +622,17 @@
 <Book Series="Ravage 2099" Number="13" Volume="1992" Year="1993">
 <Database Name="cv" Series="18470" Issue="134425" />
 </Book>
-<Book Series="The Punisher 2099" Number="11" Volume="1993" Year="1993">
+<Book Series="Punisher 2099" Number="10" Volume="1993" Year="1993">
+<Database Name="cv" Series="18467" Issue="108439" />
+</Book>
+<Book Series="Punisher 2099" Number="11" Volume="1993" Year="1993">
 <Database Name="cv" Series="18467" Issue="108440" />
 </Book>
 <Book Series="Ravage 2099" Number="14" Volume="1992" Year="1994">
 <Database Name="cv" Series="18470" Issue="134426" />
 </Book>
-<Book Series="The Punisher 2099" Number="12" Volume="1993" Year="1994">
+<Book Series="Punisher 2099" Number="12" Volume="1993" Year="1994">
 <Database Name="cv" Series="18467" Issue="108441" />
-</Book>
-<Book Series="X-Men 2099" Number="4" Volume="1993" Year="1994">
-<Database Name="cv" Series="18073" Issue="108297" />
 </Book>
 <Book Series="Spider-Man 2099" Number="15" Volume="1992" Year="1994">
 <Database Name="cv" Series="18354" Issue="108718" />
@@ -636,7 +649,7 @@
 <Book Series="Doom 2099" Number="14" Volume="1993" Year="1994">
 <Database Name="cv" Series="18445" Issue="134486" />
 </Book>
-<Book Series="The Punisher 2099" Number="13" Volume="1993" Year="1994">
+<Book Series="Punisher 2099" Number="13" Volume="1993" Year="1994">
 <Database Name="cv" Series="18467" Issue="108442" />
 </Book>
 <Book Series="2099 Unlimited" Number="4" Volume="1993" Year="1994">
@@ -648,32 +661,32 @@
 <Book Series="Spider-Man 2099" Number="17" Volume="1992" Year="1994">
 <Database Name="cv" Series="18354" Issue="108722" />
 </Book>
-<Book Series="Ravage 2099" Number="16" Volume="1992" Year="1994">
-<Database Name="cv" Series="18470" Issue="134423" />
-</Book>
-<Book Series="X-Men 2099" Number="6" Volume="1993" Year="1994">
-<Database Name="cv" Series="18073" Issue="108301" />
-</Book>
-<Book Series="X-Men 2099" Number="7" Volume="1993" Year="1994">
-<Database Name="cv" Series="18073" Issue="108298" />
-</Book>
-<Book Series="X-Men 2099" Number="8" Volume="1993" Year="1994">
-<Database Name="cv" Series="18073" Issue="107102" />
-</Book>
-<Book Series="The Punisher 2099" Number="14" Volume="1993" Year="1994">
+<Book Series="Punisher 2099" Number="14" Volume="1993" Year="1994">
 <Database Name="cv" Series="18467" Issue="108443" />
 </Book>
-<Book Series="The Punisher 2099" Number="15" Volume="1993" Year="1994">
-<Database Name="cv" Series="18467" Issue="108444" />
-</Book>
-<Book Series="The Punisher 2099" Number="16" Volume="1993" Year="1994">
-<Database Name="cv" Series="18467" Issue="108445" />
+<Book Series="Ravage 2099" Number="16" Volume="1992" Year="1994">
+<Database Name="cv" Series="18470" Issue="134423" />
 </Book>
 <Book Series="Ravage 2099" Number="17" Volume="1992" Year="1994">
 <Database Name="cv" Series="18470" Issue="113895" />
 </Book>
 <Book Series="Ravage 2099" Number="18" Volume="1992" Year="1994">
 <Database Name="cv" Series="18470" Issue="134431" />
+</Book>
+<Book Series="Punisher 2099" Number="15" Volume="1993" Year="1994">
+<Database Name="cv" Series="18467" Issue="108444" />
+</Book>
+<Book Series="Punisher 2099" Number="16" Volume="1993" Year="1994">
+<Database Name="cv" Series="18467" Issue="108445" />
+</Book>
+<Book Series="Punisher 2099" Number="17" Volume="1993" Year="1994">
+<Database Name="cv" Series="18467" Issue="108446" />
+</Book>
+<Book Series="Punisher 2099" Number="18" Volume="1993" Year="1994">
+<Database Name="cv" Series="18467" Issue="108447" />
+</Book>
+<Book Series="Punisher 2099" Number="19" Volume="1993" Year="1994">
+<Database Name="cv" Series="18467" Issue="108448" />
 </Book>
 <Book Series="Spider-Man 2099" Number="18" Volume="1992" Year="1994">
 <Database Name="cv" Series="18354" Issue="108723" />
@@ -690,23 +703,14 @@
 <Book Series="Spider-Man 2099" Number="22" Volume="1992" Year="1994">
 <Database Name="cv" Series="18354" Issue="108727" />
 </Book>
-<Book Series="Ghost Rider 2099" Number="1" Volume="1994" Year="1994">
-<Database Name="cv" Series="18412" Issue="107928" />
+<Book Series="X-Men 2099" Number="6" Volume="1993" Year="1994">
+<Database Name="cv" Series="18073" Issue="108301" />
 </Book>
-<Book Series="Ghost Rider 2099" Number="2" Volume="1994" Year="1994">
-<Database Name="cv" Series="18412" Issue="123469" />
+<Book Series="X-Men 2099" Number="7" Volume="1993" Year="1994">
+<Database Name="cv" Series="18073" Issue="108298" />
 </Book>
-<Book Series="Ghost Rider 2099" Number="3" Volume="1994" Year="1994">
-<Database Name="cv" Series="18412" Issue="134452" />
-</Book>
-<Book Series="Ghost Rider 2099" Number="4" Volume="1994" Year="1994">
-<Database Name="cv" Series="18412" Issue="134454" />
-</Book>
-<Book Series="Ghost Rider 2099" Number="5" Volume="1994" Year="1994">
-<Database Name="cv" Series="18412" Issue="134460" />
-</Book>
-<Book Series="Ghost Rider 2099" Number="6" Volume="1994" Year="1994">
-<Database Name="cv" Series="18412" Issue="134461" />
+<Book Series="X-Men 2099" Number="8" Volume="1993" Year="1994">
+<Database Name="cv" Series="18073" Issue="107102" />
 </Book>
 <Book Series="X-Men 2099" Number="9" Volume="1993" Year="1994">
 <Database Name="cv" Series="18073" Issue="108299" />
@@ -744,6 +748,30 @@
 <Book Series="Doom 2099" Number="21" Volume="1993" Year="1994">
 <Database Name="cv" Series="18445" Issue="122192" />
 </Book>
+<Book Series="Ghost Rider 2099" Number="1" Volume="1994" Year="1994">
+<Database Name="cv" Series="18412" Issue="107928" />
+</Book>
+<Book Series="Ghost Rider 2099" Number="2" Volume="1994" Year="1994">
+<Database Name="cv" Series="18412" Issue="123469" />
+</Book>
+<Book Series="Ghost Rider 2099" Number="3" Volume="1994" Year="1994">
+<Database Name="cv" Series="18412" Issue="134452" />
+</Book>
+<Book Series="Ghost Rider 2099" Number="4" Volume="1994" Year="1994">
+<Database Name="cv" Series="18412" Issue="134454" />
+</Book>
+<Book Series="Ghost Rider 2099" Number="5" Volume="1994" Year="1994">
+<Database Name="cv" Series="18412" Issue="134460" />
+</Book>
+<Book Series="Ghost Rider 2099" Number="6" Volume="1994" Year="1994">
+<Database Name="cv" Series="18412" Issue="134461" />
+</Book>
+<Book Series="Ghost Rider 2099" Number="7" Volume="1994" Year="1994">
+<Database Name="cv" Series="18412" Issue="134455" />
+</Book>
+<Book Series="Ghost Rider 2099" Number="8" Volume="1994" Year="1994">
+<Database Name="cv" Series="18412" Issue="119742" />
+</Book>
 <Book Series="Ravage 2099" Number="19" Volume="1992" Year="1994">
 <Database Name="cv" Series="18470" Issue="134430" />
 </Book>
@@ -753,17 +781,11 @@
 <Book Series="Ravage 2099" Number="21" Volume="1992" Year="1994">
 <Database Name="cv" Series="18470" Issue="113896" />
 </Book>
-<Book Series="The Punisher 2099" Number="17" Volume="1993" Year="1994">
-<Database Name="cv" Series="18467" Issue="108446" />
-</Book>
-<Book Series="The Punisher 2099" Number="18" Volume="1993" Year="1994">
-<Database Name="cv" Series="18467" Issue="108447" />
-</Book>
-<Book Series="The Punisher 2099" Number="19" Volume="1993" Year="1994">
-<Database Name="cv" Series="18467" Issue="108448" />
-</Book>
 <Book Series="2099 Unlimited" Number="5" Volume="1993" Year="1994">
 <Database Name="cv" Series="18463" Issue="123470" />
+</Book>
+<Book Series="2099 Unlimited" Number="6" Volume="1993" Year="1994">
+<Database Name="cv" Series="18463" Issue="123468" />
 </Book>
 <Book Series="Ravage 2099" Number="22" Volume="1992" Year="1994">
 <Database Name="cv" Series="18470" Issue="113897" />
@@ -771,23 +793,14 @@
 <Book Series="Ravage 2099" Number="23" Volume="1992" Year="1994">
 <Database Name="cv" Series="18470" Issue="126520" />
 </Book>
-<Book Series="Spider-Man 2099" Number="23" Volume="1992" Year="1994">
-<Database Name="cv" Series="18354" Issue="108728" />
-</Book>
 <Book Series="Spider-Man 2099 Annual" Number="1" Volume="1994" Year="1994">
 <Database Name="cv" Series="19686" Issue="118063" />
 </Book>
-<Book Series="The Punisher 2099" Number="20" Volume="1993" Year="1994">
+<Book Series="Punisher 2099" Number="20" Volume="1993" Year="1994">
 <Database Name="cv" Series="18467" Issue="108449" />
 </Book>
-<Book Series="The Punisher 2099" Number="21" Volume="1993" Year="1994">
+<Book Series="Punisher 2099" Number="21" Volume="1993" Year="1994">
 <Database Name="cv" Series="18467" Issue="108431" />
-</Book>
-<Book Series="2099 Unlimited" Number="6" Volume="1993" Year="1994">
-<Database Name="cv" Series="18463" Issue="123468" />
-</Book>
-<Book Series="Doom 2099" Number="22" Volume="1993" Year="1994">
-<Database Name="cv" Series="18445" Issue="122264" />
 </Book>
 <Book Series="X-Men 2099" Number="14" Volume="1993" Year="1994">
 <Database Name="cv" Series="18073" Issue="108327" />
@@ -795,32 +808,23 @@
 <Book Series="X-Men 2099" Number="15" Volume="1993" Year="1994">
 <Database Name="cv" Series="18073" Issue="108328" />
 </Book>
-<Book Series="Ghost Rider 2099" Number="7" Volume="1994" Year="1994">
-<Database Name="cv" Series="18412" Issue="134455" />
-</Book>
-<Book Series="Ghost Rider 2099" Number="8" Volume="1994" Year="1994">
-<Database Name="cv" Series="18412" Issue="119742" />
-</Book>
 <Book Series="Ravage 2099" Number="24" Volume="1992" Year="1994">
 <Database Name="cv" Series="18470" Issue="126521" />
 </Book>
-<Book Series="The Punisher 2099" Number="22" Volume="1993" Year="1994">
+<Book Series="Punisher 2099" Number="22" Volume="1993" Year="1994">
 <Database Name="cv" Series="18467" Issue="131258" />
 </Book>
-<Book Series="The Punisher 2099" Number="23" Volume="1993" Year="1994">
+<Book Series="Punisher 2099" Number="23" Volume="1993" Year="1994">
 <Database Name="cv" Series="18467" Issue="131259" />
 </Book>
-<Book Series="The Punisher 2099" Number="24" Volume="1993" Year="1995">
+<Book Series="Punisher 2099" Number="24" Volume="1993" Year="1995">
 <Database Name="cv" Series="18467" Issue="131260" />
 </Book>
-<Book Series="Doom 2099" Number="23" Volume="1993" Year="1994">
-<Database Name="cv" Series="18445" Issue="134483" />
+<Book Series="Spider-Man 2099" Number="23" Volume="1992" Year="1994">
+<Database Name="cv" Series="18354" Issue="108728" />
 </Book>
-<Book Series="Doom 2099" Number="24" Volume="1993" Year="1994">
-<Database Name="cv" Series="18445" Issue="122265" />
-</Book>
-<Book Series="Doom 2099" Number="25" Volume="1993" Year="1995">
-<Database Name="cv" Series="18445" Issue="134487" />
+<Book Series="Spider-Man 2099 Meets Spider-Man" Number="1" Volume="1995" Year="1995">
+<Database Name="cv" Series="19685" Issue="118062" />
 </Book>
 <Book Series="Spider-Man 2099 Special" Number="1" Volume="1995" Year="1995">
 <Database Name="cv" Series="19687" Issue="118064" />
@@ -834,23 +838,32 @@
 <Book Series="Spider-Man 2099" Number="26" Volume="1992" Year="1994">
 <Database Name="cv" Series="18354" Issue="108731" />
 </Book>
-<Book Series="Spider-Man 2099 Meets Spider-Man" Number="1" Volume="1995" Year="1995">
-<Database Name="cv" Series="19685" Issue="118062" />
-</Book>
 <Book Series="Ravage 2099" Number="25" Volume="1992" Year="1994">
 <Database Name="cv" Series="18470" Issue="126522" />
-</Book>
-<Book Series="Ravage 2099" Number="26" Volume="1992" Year="1995">
-<Database Name="cv" Series="18470" Issue="134417" />
-</Book>
-<Book Series="Ravage 2099" Number="27" Volume="1992" Year="1995">
-<Database Name="cv" Series="18470" Issue="134427" />
 </Book>
 <Book Series="Hulk 2099" Number="1" Volume="1994" Year="1994">
 <Database Name="cv" Series="21084" Issue="134437" />
 </Book>
 <Book Series="Hulk 2099" Number="2" Volume="1994" Year="1995">
 <Database Name="cv" Series="21084" Issue="134438" />
+</Book>
+<Book Series="Doom 2099" Number="22" Volume="1993" Year="1994">
+<Database Name="cv" Series="18445" Issue="122264" />
+</Book>
+<Book Series="Doom 2099" Number="23" Volume="1993" Year="1994">
+<Database Name="cv" Series="18445" Issue="134483" />
+</Book>
+<Book Series="Doom 2099" Number="24" Volume="1993" Year="1994">
+<Database Name="cv" Series="18445" Issue="122265" />
+</Book>
+<Book Series="Doom 2099" Number="25" Volume="1993" Year="1995">
+<Database Name="cv" Series="18445" Issue="134487" />
+</Book>
+<Book Series="Ravage 2099" Number="26" Volume="1992" Year="1995">
+<Database Name="cv" Series="18470" Issue="134417" />
+</Book>
+<Book Series="Ravage 2099" Number="27" Volume="1992" Year="1995">
+<Database Name="cv" Series="18470" Issue="134427" />
 </Book>
 <Book Series="X-Men 2099" Number="16" Volume="1993" Year="1995">
 <Database Name="cv" Series="18073" Issue="108369" />
@@ -885,13 +898,13 @@
 <Book Series="Spider-Man 2099" Number="31" Volume="1992" Year="1995">
 <Database Name="cv" Series="18354" Issue="108739" />
 </Book>
-<Book Series="The Punisher 2099" Number="25" Volume="1993" Year="1995">
+<Book Series="Punisher 2099" Number="25" Volume="1993" Year="1995">
 <Database Name="cv" Series="18467" Issue="131261" />
 </Book>
-<Book Series="The Punisher 2099" Number="26" Volume="1993" Year="1995">
+<Book Series="Punisher 2099" Number="26" Volume="1993" Year="1995">
 <Database Name="cv" Series="18467" Issue="131262" />
 </Book>
-<Book Series="The Punisher 2099" Number="27" Volume="1993" Year="1995">
+<Book Series="Punisher 2099" Number="27" Volume="1993" Year="1995">
 <Database Name="cv" Series="18467" Issue="131263" />
 </Book>
 <Book Series="X-Men 2099" Number="17" Volume="1993" Year="1995">
@@ -960,7 +973,7 @@
 <Book Series="Ravage 2099" Number="31" Volume="1992" Year="1995">
 <Database Name="cv" Series="18470" Issue="134422" />
 </Book>
-<Book Series="The Punisher 2099" Number="28" Volume="1993" Year="1995">
+<Book Series="Punisher 2099" Number="28" Volume="1993" Year="1995">
 <Database Name="cv" Series="18467" Issue="131264" />
 </Book>
 <Book Series="Ghost Rider 2099" Number="13" Volume="1994" Year="1995">
@@ -1005,13 +1018,13 @@
 <Book Series="Ghost Rider 2099" Number="17" Volume="1994" Year="1995">
 <Database Name="cv" Series="18412" Issue="134467" />
 </Book>
-<Book Series="The Punisher 2099" Number="29" Volume="1993" Year="1995">
+<Book Series="Punisher 2099" Number="29" Volume="1993" Year="1995">
 <Database Name="cv" Series="18467" Issue="131265" />
 </Book>
-<Book Series="The Punisher 2099" Number="30" Volume="1993" Year="1995">
+<Book Series="Punisher 2099" Number="30" Volume="1993" Year="1995">
 <Database Name="cv" Series="18467" Issue="131266" />
 </Book>
-<Book Series="The Punisher 2099" Number="31" Volume="1993" Year="1995">
+<Book Series="Punisher 2099" Number="31" Volume="1993" Year="1995">
 <Database Name="cv" Series="18467" Issue="123066" />
 </Book>
 <Book Series="Hulk 2099" Number="9" Volume="1994" Year="1995">
@@ -1065,7 +1078,7 @@
 <Book Series="Spider-Man 2099" Number="40" Volume="1992" Year="1996">
 <Database Name="cv" Series="18354" Issue="108748" />
 </Book>
-<Book Series="The Punisher 2099" Number="32" Volume="1993" Year="1995">
+<Book Series="Punisher 2099" Number="32" Volume="1993" Year="1995">
 <Database Name="cv" Series="18467" Issue="131226" />
 </Book>
 <Book Series="Ghost Rider 2099" Number="18" Volume="1994" Year="1995">
@@ -1101,10 +1114,10 @@
 <Book Series="Doom 2099" Number="37" Volume="1993" Year="1996">
 <Database Name="cv" Series="18445" Issue="152960" />
 </Book>
-<Book Series="The Punisher 2099" Number="33" Volume="1993" Year="1995">
+<Book Series="Punisher 2099" Number="33" Volume="1993" Year="1995">
 <Database Name="cv" Series="18467" Issue="131228" />
 </Book>
-<Book Series="The Punisher 2099" Number="34" Volume="1993" Year="1995">
+<Book Series="Punisher 2099" Number="34" Volume="1993" Year="1995">
 <Database Name="cv" Series="18467" Issue="131229" />
 </Book>
 <Book Series="X-Men 2099" Number="28" Volume="1993" Year="1996">
@@ -1254,6 +1267,7 @@
 <Book Series="2099: Manifest Destiny" Number="1" Volume="1998" Year="1998">
 <Database Name="cv" Series="19682" Issue="118059" />
 </Book>
+    <!-- Event Marvel 2099 ends -->
 <Book Series="The Punisher War Journal" Number="55" Volume="1988" Year="1993">
 <Database Name="cv" Series="4066" Issue="108016" />
 </Book>
@@ -1419,6 +1433,7 @@
 <Book Series="Excalibur" Number="81" Volume="1988" Year="1994">
 <Database Name="cv" Series="4052" Issue="66370" />
 </Book>
+    <!-- Event Midnight Massacre starts -->
 <Book Series="Nightstalkers" Number="10" Volume="1992" Year="1993">
 <Database Name="cv" Series="4802" Issue="95444" />
 </Book>
@@ -1434,6 +1449,8 @@
 <Book Series="Ghost Rider/Blaze: Spirits of Vengeance" Number="13" Volume="1992" Year="1993">
 <Database Name="cv" Series="4790" Issue="110470" />
 </Book>
+    <!-- Event Midnight Massacre ends -->
+    <!-- Event Road to Vengeance starts -->
 <Book Series="Ghost Rider" Number="41" Volume="1990" Year="1993">
 <Database Name="cv" Series="4397" Issue="66456" />
 </Book>
@@ -1452,6 +1469,8 @@
 <Book Series="Ghost Rider/Blaze: Spirits of Vengeance" Number="16" Volume="1992" Year="1993">
 <Database Name="cv" Series="4790" Issue="66534" />
 </Book>
+    <!-- Event Road to Vengeance ends -->
+    <!-- Event Siege of Darkness starts -->
 <Book Series="Nightstalkers" Number="14" Volume="1992" Year="1993">
 <Database Name="cv" Series="4802" Issue="104487" />
 </Book>
@@ -1475,6 +1494,9 @@
 </Book>
 <Book Series="Ghost Rider/Blaze: Spirits of Vengeance" Number="17" Volume="1992" Year="1993">
 <Database Name="cv" Series="4790" Issue="66535" />
+</Book>
+<Book Series="Silver Sable and the Wild Pack" Number="19" Volume="1992" Year="1993">
+<Database Name="cv" Series="4810" Issue="68458" />
 </Book>
 <Book Series="Nightstalkers" Number="15" Volume="1992" Year="1994">
 <Database Name="cv" Series="4802" Issue="104488" />
@@ -1503,6 +1525,7 @@
 <Book Series="Midnight Sons Unlimited" Number="4" Volume="1993" Year="1994">
 <Database Name="cv" Series="9097" Issue="66512" />
 </Book>
+    <!-- Event Siege of Darkness ends -->
 <Book Series="X-Men" Number="27" Volume="1991" Year="1993">
 <Database Name="cv" Series="4605" Issue="65728" />
 </Book>
@@ -1647,6 +1670,7 @@
 <Book Series="X-Force" Number="31" Volume="1991" Year="1994">
 <Database Name="cv" Series="4604" Issue="64508" />
 </Book>
+    <!-- Event Child’s Play starts -->
 <Book Series="X-Force" Number="32" Volume="1991" Year="1994">
 <Database Name="cv" Series="4604" Issue="107190" />
 </Book>
@@ -1659,6 +1683,7 @@
 <Book Series="The New Warriors" Number="46" Volume="1990" Year="1994">
 <Database Name="cv" Series="4407" Issue="105464" />
 </Book>
+    <!-- Event Child’s Play ends -->
 <Book Series="X-Force" Number="34" Volume="1991" Year="1994">
 <Database Name="cv" Series="4604" Issue="64509" />
 </Book>
@@ -1677,6 +1702,7 @@
 <Book Series="X-Factor" Number="105" Volume="1986" Year="1994">
 <Database Name="cv" Series="3657" Issue="65686" />
 </Book>
+    <!-- Event Time and Time Again starts -->
 <Book Series="The New Warriors" Number="47" Volume="1990" Year="1994">
 <Database Name="cv" Series="4407" Issue="105493" />
 </Book>
@@ -1701,6 +1727,7 @@
 <Book Series="The New Warriors" Number="50" Volume="1990" Year="1994">
 <Database Name="cv" Series="4407" Issue="105496" />
 </Book>
+    <!-- Event Time and Time Again ends -->
 <Book Series="Ghost Rider Annual" Number="2" Volume="1993" Year="1994">
 <Database Name="cv" Series="20061" Issue="142725" />
 </Book>
@@ -1716,6 +1743,7 @@
 <Book Series="Doctor Strange, Sorcerer Supreme" Number="69" Volume="1988" Year="1994">
 <Database Name="cv" Series="4049" Issue="139655" />
 </Book>
+    <!-- Event Phalanx Covenant starts -->
 <Book Series="The Uncanny X-Men" Number="316" Volume="1981" Year="1994">
 <Database Name="cv" Series="3092" Issue="39680" />
 </Book>
@@ -1743,6 +1771,7 @@
 <Book Series="Cable" Number="16" Volume="1993" Year="1994">
 <Database Name="cv" Series="4993" Issue="39824" />
 </Book>
+    <!-- Event Phalanx Covenant ends -->
 <Book Series="Excalibur" Number="83" Volume="1988" Year="1994">
 <Database Name="cv" Series="4052" Issue="39934" />
 </Book>
@@ -1965,6 +1994,7 @@
 <Book Series="The Punisher" Number="102" Volume="1987" Year="1995">
 <Database Name="cv" Series="3855" Issue="107414" />
 </Book>
+    <!-- Event Countdown starts -->
 <Book Series="The Punisher" Number="103" Volume="1987" Year="1995">
 <Database Name="cv" Series="3855" Issue="107428" />
 </Book>
@@ -1980,6 +2010,7 @@
 <Book Series="The Punisher War Journal" Number="80" Volume="1988" Year="1995">
 <Database Name="cv" Series="4066" Issue="77450" />
 </Book>
+    <!-- Event Countdown ends -->
 <Book Series="Cable" Number="17" Volume="1993" Year="1994">
 <Database Name="cv" Series="4993" Issue="39967" />
 </Book>
@@ -2004,6 +2035,7 @@
 <Book Series="X-Force" Number="43" Volume="1991" Year="1995">
 <Database Name="cv" Series="4604" Issue="64517" />
 </Book>
+    <!-- Event Age of Apocalypse starts -->
 <Book Series="X-Men" Number="38" Volume="1991" Year="1994">
 <Database Name="cv" Series="4605" Issue="65739" />
 </Book>
@@ -2015,6 +2047,12 @@
 </Book>
 <Book Series="X-Men" Number="39" Volume="1991" Year="1994">
 <Database Name="cv" Series="4605" Issue="65740" />
+</Book>
+<Book Series="X-Men Legends" Number="1" Volume="2021" Year="2021">
+<Database Name="cv" Series="133887" Issue="828866" />
+</Book>
+<Book Series="X-Men Legends" Number="2" Volume="2021" Year="2021">
+<Database Name="cv" Series="133887" Issue="840963" />
 </Book>
 <Book Series="X-Factor" Number="109" Volume="1986" Year="1994">
 <Database Name="cv" Series="3657" Issue="65690" />
@@ -2036,9 +2074,6 @@
 </Book>
 <Book Series="X-Men Chronicles" Number="1" Volume="1995" Year="1995">
 <Database Name="cv" Series="18037" Issue="105613" />
-</Book>
-<Book Series="X-Man '96" Number="1" Volume="1996" Year="1996">
-<Database Name="cv" Series="18050" Issue="105728" />
 </Book>
 <Book Series="Tales from the Age of Apocalypse" Number="2" Volume="1996" Year="1997">
 <Database Name="cv" Series="18054" Issue="105741" />
@@ -2178,6 +2213,7 @@
 <Book Series="X-Men: Age of Apocalypse" Number="1" Volume="2005" Year="2005">
 <Database Name="cv" Series="11501" Issue="101450" />
 </Book>
+    <!-- Event Age of Apocalypse ends -->
 <Book Series="X-Men: Prime" Number="1" Volume="1995" Year="1995">
 <Database Name="cv" Series="18154" Issue="106333" />
 </Book>
@@ -2229,6 +2265,7 @@
 <Book Series="The Last Avengers Story" Number="2" Volume="1995" Year="1995">
 <Database Name="cv" Series="19572" Issue="117446" />
 </Book>
+    <!-- Event Second Clone Saga starts -->
 <Book Series="Spider-Man: The Lost Years" Number="0" Volume="1995" Year="1996">
 <Database Name="cv" Series="20732" Issue="124299" />
 </Book>
@@ -2391,7 +2428,7 @@
 <Book Series="Venom Super Special" Number="1" Volume="1995" Year="1995">
 <Database Name="cv" Series="22554" Issue="135337" />
 </Book>
-<Book Series="Spectacular Spider-Man Super Special" Number="1" Volume="1995" Year="1995">
+<Book Series="The Spectacular Spider-Man Super Special" Number="1" Volume="1995" Year="1995">
 <Database Name="cv" Series="23407" Issue="140414" />
 </Book>
 <Book Series="Web of Spider-Man Super Special" Number="1" Volume="1995" Year="1995">
@@ -2472,9 +2509,6 @@
 <Book Series="Scarlet Spider Unlimited" Number="1" Volume="1995" Year="1995">
 <Database Name="cv" Series="23665" Issue="141782" />
 </Book>
-<Book Series="The New Warriors" Number="65" Volume="1990" Year="1995">
-<Database Name="cv" Series="4407" Issue="105500" />
-</Book>
 <Book Series="Web of Scarlet Spider" Number="2" Volume="1995" Year="1995">
 <Database Name="cv" Series="11136" Issue="97651" />
 </Book>
@@ -2505,28 +2539,22 @@
 <Book Series="The Sensational Spider-Man" Number="0" Volume="1996" Year="1996">
 <Database Name="cv" Series="5788" Issue="77941" />
 </Book>
-<Book Series="The Amazing Spider-Man '96" Number="1" Volume="1996" Year="1996">
-<Database Name="cv" Series="60436" Issue="143308" />
-</Book>
-<Book Series="Spider-Man Holiday Special" Number="1" Volume="1995" Year="1995">
-<Database Name="cv" Series="33793" Issue="219686" />
-</Book>
 <Book Series="Spider-Man/Punisher: Family Plot" Number="1" Volume="1996" Year="1996">
 <Database Name="cv" Series="21885" Issue="131861" />
 </Book>
 <Book Series="Spider-Man/Punisher: Family Plot" Number="2" Volume="1996" Year="1996">
 <Database Name="cv" Series="21885" Issue="166265" />
 </Book>
-<Book Series="Spider-Man: The Final Adventure" Number="1" Volume="1996" Year="1995">
+<Book Series="Spider-Man: The Final Adventure" Number="1" Volume="1995" Year="1995">
 <Database Name="cv" Series="21004" Issue="125747" />
 </Book>
-<Book Series="Spider-Man: The Final Adventure" Number="2" Volume="1996" Year="1996">
+<Book Series="Spider-Man: The Final Adventure" Number="2" Volume="1995" Year="1996">
 <Database Name="cv" Series="21004" Issue="125769" />
 </Book>
-<Book Series="Spider-Man: The Final Adventure" Number="3" Volume="1996" Year="1996">
+<Book Series="Spider-Man: The Final Adventure" Number="3" Volume="1995" Year="1996">
 <Database Name="cv" Series="21004" Issue="125770" />
 </Book>
-<Book Series="Spider-Man: The Final Adventure" Number="4" Volume="1996" Year="1996">
+<Book Series="Spider-Man: The Final Adventure" Number="4" Volume="1995" Year="1996">
 <Database Name="cv" Series="21004" Issue="125771" />
 </Book>
 <Book Series="The Amazing Spider-Man" Number="407" Volume="1963" Year="1996">
@@ -2718,9 +2746,10 @@
 <Book Series="Spider-Man" Number="75" Volume="1990" Year="1996">
 <Database Name="cv" Series="4421" Issue="64653" />
 </Book>
-<Book Series="Osborn Journals" Number="1" Volume="1996" Year="1997">
+<Book Series="Osborne Journals" Number="1" Volume="1997" Year="1997">
 <Database Name="cv" Series="27668" Issue="169250" />
 </Book>
+    <!-- Event Second Clone Saga ends -->
 <Book Series="X-Men" Number="45" Volume="1991" Year="1995">
 <Database Name="cv" Series="4605" Issue="65746" />
 </Book>
@@ -2820,6 +2849,7 @@
 <Book Series="Doctor Strange, Sorcerer Supreme" Number="80" Volume="1988" Year="1995">
 <Database Name="cv" Series="4049" Issue="41276" />
 </Book>
+    <!-- Event Over the Edge starts -->
 <Book Series="Double Edge: Alpha" Number="1" Volume="1995" Year="1995">
 <Database Name="cv" Series="21769" Issue="131272" />
 </Book>
@@ -2841,6 +2871,7 @@
 <Book Series="The Incredible Hulk" Number="434" Volume="1968" Year="1995">
 <Database Name="cv" Series="2406" Issue="41516" />
 </Book>
+    <!-- Event Over the Edge ends -->
 <Book Series="Doctor Strange, Sorcerer Supreme" Number="82" Volume="1988" Year="1995">
 <Database Name="cv" Series="4049" Issue="41534" />
 </Book>
@@ -2879,9 +2910,6 @@
 </Book>
 <Book Series="Thor" Number="494" Volume="1966" Year="1996">
 <Database Name="cv" Series="2294" Issue="42020" />
-</Book>
-<Book Series="Daredevil: Cage Match" Number="1" Volume="2010" Year="2010">
-<Database Name="cv" Series="33122" Issue="213800" />
 </Book>
 <Book Series="Punisher Kills the Marvel Universe" Number="1" Volume="1995" Year="1995">
 <Database Name="cv" Series="18681" Issue="110386" />
@@ -3066,6 +3094,7 @@
 <Book Series="Excalibur" Number="98" Volume="1988" Year="1996">
 <Database Name="cv" Series="4052" Issue="66381" />
 </Book>
+    <!-- Event Onslaught Saga starts -->
 <Book Series="The Uncanny X-Men" Number="322" Volume="1981" Year="1995">
 <Database Name="cv" Series="3092" Issue="41143" />
 </Book>
@@ -3228,6 +3257,7 @@
 <Book Series="Onslaught: Epilogue" Number="1" Volume="1997" Year="1997">
 <Database Name="cv" Series="18279" Issue="107020" />
 </Book>
+    <!-- Event Onslaught Saga ends -->
 <Book Series="Excalibur" Number="101" Volume="1988" Year="1996">
 <Database Name="cv" Series="4052" Issue="66384" />
 </Book>
@@ -3492,6 +3522,7 @@
 <Book Series="The Incredible Hulk" Number="457" Volume="1968" Year="1997">
 <Database Name="cv" Series="2406" Issue="44188" />
 </Book>
+    <!-- Event Operation: Zero Tolerance starts -->
 <Book Series="Generation X" Number="27" Volume="1994" Year="1997">
 <Database Name="cv" Series="5300" Issue="43683" />
 </Book>
@@ -3552,6 +3583,7 @@
 <Book Series="Wolverine" Number="118" Volume="1988" Year="1997">
 <Database Name="cv" Series="4250" Issue="51187" />
 </Book>
+    <!-- Event Operation: Zero Tolerance ends -->
 <Book Series="X-Men" Number="-1" Volume="1991" Year="1997">
 <Database Name="cv" Series="4605" Issue="125026" />
 </Book>
@@ -3584,9 +3616,6 @@
 </Book>
 <Book Series="Deadpool" Number="7" Volume="1997" Year="1997">
 <Database Name="cv" Series="6000" Issue="44005" />
-</Book>
-<Book Series="Daredevil / Deadpool '97" Number="1" Volume="1997" Year="1997">
-<Database Name="cv" Series="26448" Issue="157856" />
 </Book>
 <Book Series="Deadpool" Number="8" Volume="1997" Year="1997">
 <Database Name="cv" Series="6000" Issue="44118" />
@@ -3648,6 +3677,7 @@
 <Book Series="The Incredible Hulk" Number="459" Volume="1968" Year="1997">
 <Database Name="cv" Series="2406" Issue="80802" />
 </Book>
+    <!-- Event Heroes Reborn starts -->
 <Book Series="Captain America" Number="1" Volume="1996" Year="1996">
 <Database Name="cv" Series="5776" Issue="42979" />
 </Book>
@@ -3663,23 +3693,23 @@
 <Book Series="Captain America" Number="5" Volume="1996" Year="1997">
 <Database Name="cv" Series="5776" Issue="65829" />
 </Book>
+<Book Series="Avengers" Number="1" Volume="1996" Year="1996">
+<Database Name="cv" Series="6742" Issue="48257" />
+</Book>
 <Book Series="Fantastic Four" Number="1" Volume="1996" Year="1996">
 <Database Name="cv" Series="9462" Issue="77803" />
 </Book>
 <Book Series="Fantastic Four" Number="2" Volume="1996" Year="1996">
 <Database Name="cv" Series="9462" Issue="77804" />
 </Book>
-<Book Series="Avengers" Number="1" Volume="1996" Year="1996">
-<Database Name="cv" Series="6742" Issue="48257" />
-</Book>
-<Book Series="Fantastic Four" Number="3" Volume="1996" Year="1997">
-<Database Name="cv" Series="9462" Issue="77805" />
-</Book>
 <Book Series="Avengers" Number="2" Volume="1996" Year="1996">
 <Database Name="cv" Series="6742" Issue="48258" />
 </Book>
 <Book Series="Avengers" Number="3" Volume="1996" Year="1997">
 <Database Name="cv" Series="6742" Issue="48259" />
+</Book>
+<Book Series="Fantastic Four" Number="3" Volume="1996" Year="1997">
+<Database Name="cv" Series="9462" Issue="77805" />
 </Book>
 <Book Series="Iron Man" Number="1" Volume="1996" Year="1996">
 <Database Name="cv" Series="18800" Issue="111124" />
@@ -3693,14 +3723,14 @@
 <Book Series="Iron Man" Number="4" Volume="1996" Year="1997">
 <Database Name="cv" Series="18800" Issue="157727" />
 </Book>
-<Book Series="Iron Man" Number="5" Volume="1996" Year="1997">
-<Database Name="cv" Series="18800" Issue="157728" />
-</Book>
 <Book Series="Avengers" Number="4" Volume="1996" Year="1997">
 <Database Name="cv" Series="6742" Issue="48260" />
 </Book>
 <Book Series="Avengers" Number="5" Volume="1996" Year="1997">
 <Database Name="cv" Series="6742" Issue="48261" />
+</Book>
+<Book Series="Iron Man" Number="5" Volume="1996" Year="1997">
+<Database Name="cv" Series="18800" Issue="157728" />
 </Book>
 <Book Series="Fantastic Four" Number="4" Volume="1996" Year="1997">
 <Database Name="cv" Series="9462" Issue="77806" />
@@ -3732,6 +3762,12 @@
 <Book Series="Iron Man" Number="9" Volume="1996" Year="1997">
 <Database Name="cv" Series="18800" Issue="157732" />
 </Book>
+<Book Series="Iron Man" Number="10" Volume="1996" Year="1997">
+<Database Name="cv" Series="18800" Issue="157733" />
+</Book>
+<Book Series="Iron Man" Number="11" Volume="1996" Year="1997">
+<Database Name="cv" Series="18800" Issue="157734" />
+</Book>
 <Book Series="Avengers" Number="7" Volume="1996" Year="1997">
 <Database Name="cv" Series="6742" Issue="48263" />
 </Book>
@@ -3750,21 +3786,6 @@
 <Book Series="Avengers" Number="11" Volume="1996" Year="1997">
 <Database Name="cv" Series="6742" Issue="48267" />
 </Book>
-<Book Series="Iron Man" Number="10" Volume="1996" Year="1997">
-<Database Name="cv" Series="18800" Issue="157733" />
-</Book>
-<Book Series="Iron Man" Number="11" Volume="1996" Year="1997">
-<Database Name="cv" Series="18800" Issue="157734" />
-</Book>
-<Book Series="Fantastic Four" Number="8" Volume="1996" Year="1997">
-<Database Name="cv" Series="9462" Issue="77810" />
-</Book>
-<Book Series="Fantastic Four" Number="9" Volume="1996" Year="1997">
-<Database Name="cv" Series="9462" Issue="77811" />
-</Book>
-<Book Series="Fantastic Four" Number="10" Volume="1996" Year="1997">
-<Database Name="cv" Series="9462" Issue="77812" />
-</Book>
 <Book Series="Captain America" Number="8" Volume="1996" Year="1997">
 <Database Name="cv" Series="5776" Issue="43770" />
 </Book>
@@ -3776,6 +3797,15 @@
 </Book>
 <Book Series="Captain America" Number="11" Volume="1996" Year="1997">
 <Database Name="cv" Series="5776" Issue="65831" />
+</Book>
+<Book Series="Fantastic Four" Number="8" Volume="1996" Year="1997">
+<Database Name="cv" Series="9462" Issue="77810" />
+</Book>
+<Book Series="Fantastic Four" Number="9" Volume="1996" Year="1997">
+<Database Name="cv" Series="9462" Issue="77811" />
+</Book>
+<Book Series="Fantastic Four" Number="10" Volume="1996" Year="1997">
+<Database Name="cv" Series="9462" Issue="77812" />
 </Book>
 <Book Series="Fantastic Four" Number="11" Volume="1996" Year="1997">
 <Database Name="cv" Series="9462" Issue="77813" />
@@ -3819,14 +3849,14 @@
 <Book Series="Heroes Reborn: Doomsday" Number="1" Volume="2000" Year="2000">
 <Database Name="cv" Series="21943" Issue="132413" />
 </Book>
+<Book Series="Heroes Reborn: Ashema" Number="1" Volume="2000" Year="2000">
+<Database Name="cv" Series="21946" Issue="132416" />
+</Book>
 <Book Series="Heroes Reborn: Rebel" Number="1" Volume="2000" Year="2000">
 <Database Name="cv" Series="21944" Issue="132414" />
 </Book>
 <Book Series="Heroes Reborn: Masters of Evil" Number="1" Volume="2000" Year="2000">
 <Database Name="cv" Series="21945" Issue="132415" />
-</Book>
-<Book Series="Heroes Reborn: Ashema" Number="1" Volume="2000" Year="2000">
-<Database Name="cv" Series="21946" Issue="132416" />
 </Book>
 <Book Series="Heroes Reborn: Remnants" Number="1" Volume="2000" Year="2000">
 <Database Name="cv" Series="21942" Issue="132412" />
@@ -3837,6 +3867,7 @@
 <Book Series="Heroes Reborn: Doom" Number="1" Volume="2000" Year="2000">
 <Database Name="cv" Series="22574" Issue="135453" />
 </Book>
+    <!-- Event Heroes Reborn ends -->
 <Book Series="The Incredible Hulk" Number="460" Volume="1968" Year="1998">
 <Database Name="cv" Series="2406" Issue="80803" />
 </Book>
@@ -3996,6 +4027,7 @@
 <Book Series="Avengers" Number="6" Volume="1998" Year="1998">
 <Database Name="cv" Series="7084" Issue="50765" />
 </Book>
+    <!-- Event Spider-Man: Identity Crisis starts -->
 <Book Series="The Amazing Spider-Man" Number="434" Volume="1963" Year="1998">
 <Database Name="cv" Series="2127" Issue="64470" />
 </Book>
@@ -4020,6 +4052,7 @@
 <Book Series="The Spectacular Spider-Man" Number="258" Volume="1976" Year="1998">
 <Database Name="cv" Series="2870" Issue="45033" />
 </Book>
+    <!-- Event Spider-Man: Identity Crisis ends -->
 <Book Series="Deadpool" Number="12" Volume="1997" Year="1998">
 <Database Name="cv" Series="6000" Issue="44599" />
 </Book>
@@ -4239,9 +4272,6 @@
 <Book Series="Quicksilver" Number="12" Volume="1997" Year="1998">
 <Database Name="cv" Series="6013" Issue="45393" />
 </Book>
-<Book Series="Heroes for Hire / Quicksilver '98" Number="1" Volume="1998" Year="1998">
-<Database Name="cv" Series="19807" Issue="118824" />
-</Book>
 <Book Series="Deadpool" Number="18" Volume="1997" Year="1998">
 <Database Name="cv" Series="6000" Issue="45144" />
 </Book>
@@ -4371,40 +4401,40 @@
 <Book Series="Heroes for Hire" Number="19" Volume="1997" Year="1999">
 <Database Name="cv" Series="6003" Issue="45633" />
 </Book>
-<Book Series="Avengers Forever" Number="1" Volume="1998" Year="1998">
+<Book Series="Avengers: Forever" Number="1" Volume="1998" Year="1998">
 <Database Name="cv" Series="11015" Issue="96135" />
 </Book>
-<Book Series="Avengers Forever" Number="2" Volume="1998" Year="1999">
+<Book Series="Avengers: Forever" Number="2" Volume="1998" Year="1999">
 <Database Name="cv" Series="11015" Issue="96136" />
 </Book>
-<Book Series="Avengers Forever" Number="3" Volume="1998" Year="1999">
+<Book Series="Avengers: Forever" Number="3" Volume="1998" Year="1999">
 <Database Name="cv" Series="11015" Issue="96137" />
 </Book>
-<Book Series="Avengers Forever" Number="4" Volume="1998" Year="1999">
+<Book Series="Avengers: Forever" Number="4" Volume="1998" Year="1999">
 <Database Name="cv" Series="11015" Issue="96138" />
 </Book>
-<Book Series="Avengers Forever" Number="5" Volume="1998" Year="1999">
+<Book Series="Avengers: Forever" Number="5" Volume="1998" Year="1999">
 <Database Name="cv" Series="11015" Issue="96139" />
 </Book>
-<Book Series="Avengers Forever" Number="6" Volume="1998" Year="1999">
+<Book Series="Avengers: Forever" Number="6" Volume="1998" Year="1999">
 <Database Name="cv" Series="11015" Issue="96140" />
 </Book>
-<Book Series="Avengers Forever" Number="7" Volume="1998" Year="1999">
+<Book Series="Avengers: Forever" Number="7" Volume="1998" Year="1999">
 <Database Name="cv" Series="11015" Issue="96141" />
 </Book>
-<Book Series="Avengers Forever" Number="8" Volume="1998" Year="1999">
+<Book Series="Avengers: Forever" Number="8" Volume="1998" Year="1999">
 <Database Name="cv" Series="11015" Issue="96142" />
 </Book>
-<Book Series="Avengers Forever" Number="9" Volume="1998" Year="1999">
+<Book Series="Avengers: Forever" Number="9" Volume="1998" Year="1999">
 <Database Name="cv" Series="11015" Issue="96143" />
 </Book>
-<Book Series="Avengers Forever" Number="10" Volume="1998" Year="1999">
+<Book Series="Avengers: Forever" Number="10" Volume="1998" Year="1999">
 <Database Name="cv" Series="11015" Issue="96144" />
 </Book>
-<Book Series="Avengers Forever" Number="11" Volume="1998" Year="1999">
+<Book Series="Avengers: Forever" Number="11" Volume="1998" Year="1999">
 <Database Name="cv" Series="11015" Issue="96145" />
 </Book>
-<Book Series="Avengers Forever" Number="12" Volume="1998" Year="2000">
+<Book Series="Avengers: Forever" Number="12" Volume="1998" Year="2000">
 <Database Name="cv" Series="11015" Issue="96146" />
 </Book>
 <Book Series="Wolverine" Number="129" Volume="1988" Year="1998">
@@ -4632,6 +4662,7 @@
 <Book Series="Iron Man" Number="20" Volume="1998" Year="1999">
 <Database Name="cv" Series="6504" Issue="51034" />
 </Book>
+    <!-- Event MC2 starts -->
 <Book Series="What If...?" Number="105" Volume="1989" Year="1998">
 <Database Name="cv" Series="4249" Issue="44687" />
 </Book>
@@ -4742,9 +4773,6 @@
 </Book>
 <Book Series="J2" Number="12" Volume="1998" Year="1999">
 <Database Name="cv" Series="6216" Issue="46006" />
-</Book>
-<Book Series="Spider-Girl" Number="½" Volume="1998" Year="1999">
-<Database Name="cv" Series="6218" Issue="140972" />
 </Book>
 <Book Series="Spider-Girl 1999" Number="1" Volume="1999" Year="1999">
 <Database Name="cv" Series="23208" Issue="139640" />
@@ -5307,6 +5335,7 @@
 <Book Series="Captain America Corps" Number="5" Volume="2011" Year="2011">
 <Database Name="cv" Series="40712" Issue="297691" />
 </Book>
+    <!-- Event MC2 ends -->
 <Book Series="Daredevil/Spider-Man" Number="1" Volume="2001" Year="2001">
 <Database Name="cv" Series="27657" Issue="169132" />
 </Book>
@@ -5364,11 +5393,9 @@
 <Book Series="Black Panther" Number="12" Volume="1998" Year="1999">
 <Database Name="cv" Series="6496" Issue="46492" />
 </Book>
+    <!-- Event Eighth Day starts -->
 <Book Series="Iron Man" Number="21" Volume="1998" Year="1999">
 <Database Name="cv" Series="6504" Issue="51035" />
-</Book>
-<Book Series="Thor" Number="17" Volume="1998" Year="1999">
-<Database Name="cv" Series="6226" Issue="127575" />
 </Book>
 <Book Series="Iron Man" Number="22" Volume="1998" Year="1999">
 <Database Name="cv" Series="6504" Issue="51036" />
@@ -5379,6 +5406,7 @@
 <Book Series="Juggernaut: The Eighth Day" Number="1" Volume="1999" Year="1999">
 <Database Name="cv" Series="19218" Issue="115161" />
 </Book>
+    <!-- Event Eighth Day ends -->
 <Book Series="Thor" Number="18" Volume="1998" Year="1999">
 <Database Name="cv" Series="6226" Issue="75665" />
 </Book>
@@ -5390,9 +5418,6 @@
 </Book>
 <Book Series="Thor" Number="21" Volume="1998" Year="2000">
 <Database Name="cv" Series="6226" Issue="127576" />
-</Book>
-<Book Series="Thor 2000" Number="1" Volume="2000" Year="2000">
-<Database Name="cv" Series="60449" Issue="159025" />
 </Book>
 <Book Series="Thor" Number="22" Volume="1998" Year="2000">
 <Database Name="cv" Series="6226" Issue="75668" />
@@ -5436,6 +5461,7 @@
 <Book Series="Avengers" Number="27" Volume="1998" Year="2000">
 <Database Name="cv" Series="7084" Issue="50786" />
 </Book>
+    <!-- Event The Hunt for Xavier starts -->
 <Book Series="The Uncanny X-Men" Number="362" Volume="1981" Year="1998">
 <Database Name="cv" Series="3092" Issue="45528" />
 </Book>
@@ -5454,9 +5480,11 @@
 <Book Series="X-Men" Number="84" Volume="1991" Year="1999">
 <Database Name="cv" Series="4605" Issue="65783" />
 </Book>
+    <!-- Event The Hunt for Xavier ends -->
 <Book Series="The Uncanny X-Men" Number="365" Volume="1981" Year="1999">
 <Database Name="cv" Series="3092" Issue="45681" />
 </Book>
+    <!-- Event Magneto War starts -->
 <Book Series="X-Men: Magneto War" Number="1" Volume="1999" Year="1999">
 <Database Name="cv" Series="21069" Issue="126243" />
 </Book>
@@ -5481,6 +5509,7 @@
 <Book Series="Magneto Rex" Number="3" Volume="1999" Year="1999">
 <Database Name="cv" Series="20474" Issue="122579" />
 </Book>
+    <!-- Event Magneto War ends -->
 <Book Series="X-Men Unlimited" Number="24" Volume="1993" Year="1999">
 <Database Name="cv" Series="5066" Issue="70497" />
 </Book>
