@@ -33,17 +33,17 @@
 <Book Series="Captain Marvel" Number="34" Volume="1968" Year="1974">
 <Database Name="cv" Series="2401" Issue="14571" />
 </Book>
-<Book Series="Doctor Strange" Number="178" Volume="1968" Year="1969">
-<Database Name="cv" Series="2403" Issue="10097" />
+<Book Series="Strange Tales" Number="178" Volume="1973" Year="1975">
+<Database Name="cv" Series="2643" Issue="15076" />
 </Book>
-<Book Series="Doctor Strange" Number="179" Volume="1968" Year="1969">
-<Database Name="cv" Series="2403" Issue="10152" />
+<Book Series="Strange Tales" Number="179" Volume="1973" Year="1975">
+<Database Name="cv" Series="2643" Issue="108987" />
 </Book>
-<Book Series="Doctor Strange" Number="180" Volume="1968" Year="1969">
-<Database Name="cv" Series="2403" Issue="10204" />
+<Book Series="Strange Tales" Number="180" Volume="1973" Year="1975">
+<Database Name="cv" Series="2643" Issue="15291" />
 </Book>
-<Book Series="Doctor Strange" Number="181" Volume="1968" Year="1969">
-<Database Name="cv" Series="2403" Issue="10308" />
+<Book Series="Strange Tales" Number="181" Volume="1973" Year="1975">
+<Database Name="cv" Series="2643" Issue="15500" />
 </Book>
 <Book Series="Warlock" Number="9" Volume="1972" Year="1975">
 <Database Name="cv" Series="2583" Issue="15708" />
@@ -411,16 +411,16 @@
 <Book Series="Thanos Annual" Number="1" Volume="2014" Year="2014">
 <Database Name="cv" Series="74330" Issue="454106" />
 </Book>
-<Book Series="Thanos vs. Hulk" Number="1" Volume="2014" Year="2015">
+<Book Series="Thanos vs. Hulk" Number="1" Volume="2015" Year="2015">
 <Database Name="cv" Series="78550" Issue="471970" />
 </Book>
-<Book Series="Thanos vs. Hulk" Number="2" Volume="2014" Year="2015">
+<Book Series="Thanos vs. Hulk" Number="2" Volume="2015" Year="2015">
 <Database Name="cv" Series="78550" Issue="475946" />
 </Book>
-<Book Series="Thanos vs. Hulk" Number="3" Volume="2014" Year="2015">
+<Book Series="Thanos vs. Hulk" Number="3" Volume="2015" Year="2015">
 <Database Name="cv" Series="78550" Issue="479264" />
 </Book>
-<Book Series="Thanos vs. Hulk" Number="4" Volume="2014" Year="2015">
+<Book Series="Thanos vs. Hulk" Number="4" Volume="2015" Year="2015">
 <Database Name="cv" Series="78550" Issue="483360" />
 </Book>
 <Book Series="Thanos: The Infinity Revelation" Number="1" Volume="2014" Year="2014">
