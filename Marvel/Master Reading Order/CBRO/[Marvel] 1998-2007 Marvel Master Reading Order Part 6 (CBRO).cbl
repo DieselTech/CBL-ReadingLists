@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ReadingList xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-<Name>[Marvel] Marvel Master Reading Order Part #06 (WEB-CBRO)</Name>
-<NumIssues>830</NumIssues>
+<Name>[Marvel] 1998-2007 Marvel Master Reading Order Part 6 (CBRO)</Name>
+<NumIssues>827</NumIssues>
 <Books>
 <Book Series="Webspinners: Tales of Spider-Man" Number="1" Volume="1999" Year="1999">
 <Database Name="cv" Series="9375" Issue="75623" />
@@ -162,23 +162,23 @@
 <Book Series="Marvel Boy" Number="6" Volume="2000" Year="2001">
 <Database Name="cv" Series="9466" Issue="77827" />
 </Book>
-<Book Series="Blade: Vampire Hunter" Number="1" Volume="1999" Year="1999">
-<Database Name="cv" Series="31627" Issue="208855" />
+<Book Series="Blade" Number="1" Volume="2002" Year="2002">
+<Database Name="cv" Series="21836" Issue="131645" />
 </Book>
-<Book Series="Blade: Vampire Hunter" Number="2" Volume="1999" Year="2000">
-<Database Name="cv" Series="31627" Issue="197697" />
+<Book Series="Blade" Number="2" Volume="2002" Year="2002">
+<Database Name="cv" Series="21836" Issue="131707" />
 </Book>
-<Book Series="Blade: Vampire Hunter" Number="3" Volume="1999" Year="2000">
-<Database Name="cv" Series="31627" Issue="198521" />
+<Book Series="Blade" Number="3" Volume="2002" Year="2002">
+<Database Name="cv" Series="21836" Issue="131708" />
 </Book>
-<Book Series="Blade: Vampire Hunter" Number="4" Volume="1999" Year="2000">
-<Database Name="cv" Series="31627" Issue="210024" />
+<Book Series="Blade" Number="4" Volume="2002" Year="2002">
+<Database Name="cv" Series="21836" Issue="131709" />
 </Book>
-<Book Series="Blade: Vampire Hunter" Number="5" Volume="1999" Year="2000">
-<Database Name="cv" Series="31627" Issue="219406" />
+<Book Series="Blade" Number="5" Volume="2002" Year="2002">
+<Database Name="cv" Series="21836" Issue="131710" />
 </Book>
-<Book Series="Blade: Vampire Hunter" Number="6" Volume="1999" Year="2000">
-<Database Name="cv" Series="31627" Issue="219407" />
+<Book Series="Blade" Number="6" Volume="2002" Year="2002">
+<Database Name="cv" Series="21836" Issue="131711" />
 </Book>
 <Book Series="Thunderbolts" Number="33" Volume="1997" Year="1999">
 <Database Name="cv" Series="6020" Issue="46171" />
@@ -546,14 +546,14 @@
 <Book Series="Black Panther" Number="33" Volume="1998" Year="2001">
 <Database Name="cv" Series="6496" Issue="50817" />
 </Book>
-<Book Series="Captain Marvel" Number="17" Volume="2002" Year="2004">
-<Database Name="cv" Series="18296" Issue="152550" />
+<Book Series="Captain Marvel" Number="17" Volume="1999" Year="2001">
+<Database Name="cv" Series="6458" Issue="80555" />
 </Book>
-<Book Series="Captain Marvel" Number="18" Volume="2002" Year="2004">
-<Database Name="cv" Series="18296" Issue="152549" />
+<Book Series="Captain Marvel" Number="18" Volume="1999" Year="2001">
+<Database Name="cv" Series="6458" Issue="80556" />
 </Book>
-<Book Series="Captain Marvel" Number="19" Volume="2002" Year="2004">
-<Database Name="cv" Series="18296" Issue="152548" />
+<Book Series="Captain Marvel" Number="19" Volume="1999" Year="2001">
+<Database Name="cv" Series="6458" Issue="80557" />
 </Book>
 <Book Series="The Punisher" Number="1" Volume="2001" Year="2001">
 <Database Name="cv" Series="9133" Issue="68397" />
@@ -978,22 +978,22 @@
 <Book Series="Gambit and Bishop: Alpha" Number="1" Volume="2001" Year="2001">
 <Database Name="cv" Series="61164" Issue="136117" />
 </Book>
-<Book Series="Gambit &#38; Bishop" Number="1" Volume="2001" Year="2001">
+<Book Series="Gambit &amp; Bishop" Number="1" Volume="2001" Year="2001">
 <Database Name="cv" Series="10906" Issue="94056" />
 </Book>
-<Book Series="Gambit &#38; Bishop" Number="2" Volume="2001" Year="2001">
+<Book Series="Gambit &amp; Bishop" Number="2" Volume="2001" Year="2001">
 <Database Name="cv" Series="10906" Issue="94057" />
 </Book>
-<Book Series="Gambit &#38; Bishop" Number="3" Volume="2001" Year="2001">
+<Book Series="Gambit &amp; Bishop" Number="3" Volume="2001" Year="2001">
 <Database Name="cv" Series="10906" Issue="94058" />
 </Book>
-<Book Series="Gambit &#38; Bishop" Number="4" Volume="2001" Year="2001">
+<Book Series="Gambit &amp; Bishop" Number="4" Volume="2001" Year="2001">
 <Database Name="cv" Series="10906" Issue="94059" />
 </Book>
-<Book Series="Gambit &#38; Bishop" Number="5" Volume="2001" Year="2001">
+<Book Series="Gambit &amp; Bishop" Number="5" Volume="2001" Year="2001">
 <Database Name="cv" Series="10906" Issue="94060" />
 </Book>
-<Book Series="Gambit &#38; Bishop" Number="6" Volume="2001" Year="2001">
+<Book Series="Gambit &amp; Bishop" Number="6" Volume="2001" Year="2001">
 <Database Name="cv" Series="10906" Issue="94061" />
 </Book>
 <Book Series="Spider-Man: Blue" Number="1" Volume="2002" Year="2002">
@@ -1040,9 +1040,6 @@
 </Book>
 <Book Series="Avengers" Number="44" Volume="1998" Year="2001">
 <Database Name="cv" Series="7084" Issue="50803" />
-</Book>
-<Book Series="Avengers 2001" Number="1" Volume="2001" Year="2001">
-<Database Name="cv" Series="39917" Issue="269236" />
 </Book>
 <Book Series="Avengers" Number="45" Volume="1998" Year="2001">
 <Database Name="cv" Series="7084" Issue="50804" />
@@ -1620,23 +1617,23 @@
 <Book Series="Sentinel" Number="12" Volume="2003" Year="2004">
 <Database Name="cv" Series="25511" Issue="150494" />
 </Book>
-<Book Series="Blade" Number="1" Volume="2002" Year="2002">
-<Database Name="cv" Series="21836" Issue="131645" />
+<Book Series="Blade" Number="1" Volume="2006" Year="2006">
+<Database Name="cv" Series="18117" Issue="108513" />
 </Book>
-<Book Series="Blade" Number="2" Volume="2002" Year="2002">
-<Database Name="cv" Series="21836" Issue="131707" />
+<Book Series="Blade" Number="2" Volume="2006" Year="2006">
+<Database Name="cv" Series="18117" Issue="108522" />
 </Book>
-<Book Series="Blade" Number="3" Volume="2002" Year="2002">
-<Database Name="cv" Series="21836" Issue="131708" />
+<Book Series="Blade" Number="3" Volume="2006" Year="2007">
+<Database Name="cv" Series="18117" Issue="108521" />
 </Book>
-<Book Series="Blade" Number="4" Volume="2002" Year="2002">
-<Database Name="cv" Series="21836" Issue="131709" />
+<Book Series="Blade" Number="4" Volume="2006" Year="2007">
+<Database Name="cv" Series="18117" Issue="106153" />
 </Book>
-<Book Series="Blade" Number="5" Volume="2002" Year="2002">
-<Database Name="cv" Series="21836" Issue="131710" />
+<Book Series="Blade" Number="5" Volume="2006" Year="2007">
+<Database Name="cv" Series="18117" Issue="108514" />
 </Book>
-<Book Series="Blade" Number="6" Volume="2002" Year="2002">
-<Database Name="cv" Series="21836" Issue="131711" />
+<Book Series="Blade" Number="6" Volume="2006" Year="2007">
+<Database Name="cv" Series="18117" Issue="108515" />
 </Book>
 <Book Series="Excalibur" Number="1" Volume="2001" Year="2001">
 <Database Name="cv" Series="22316" Issue="134197" />
@@ -1679,9 +1676,6 @@
 </Book>
 <Book Series="New X-Men" Number="116" Volume="2001" Year="2001">
 <Database Name="cv" Series="9121" Issue="66994" />
-</Book>
-<Book Series="X-Men 2001" Number="1" Volume="2001" Year="2001">
-<Database Name="cv" Series="21334" Issue="128914" />
 </Book>
 <Book Series="New X-Men" Number="117" Volume="2001" Year="2001">
 <Database Name="cv" Series="9121" Issue="66995" />
@@ -2064,9 +2058,6 @@
 <Book Series="Soldier X" Number="12" Volume="2002" Year="2003">
 <Database Name="cv" Series="9959" Issue="90008" />
 </Book>
-<Book Series="Weapon X" Number="½" Volume="2002" Year="2002">
-<Database Name="cv" Series="18390" Issue="223247" />
-</Book>
 <Book Series="Weapon X: The Draft - Agent Zero" Number="1" Volume="2002" Year="2002">
 <Database Name="cv" Series="20367" Issue="121848" />
 </Book>
@@ -2211,10 +2202,10 @@
 <Book Series="Daredevil" Number="55" Volume="1998" Year="2004">
 <Database Name="cv" Series="6209" Issue="93405" />
 </Book>
-<Book Series="Wolverine &#38; Doop" Number="1" Volume="2003" Year="2003">
+<Book Series="Wolverine &amp; Doop" Number="1" Volume="2003" Year="2003">
 <Database Name="cv" Series="18514" Issue="108701" />
 </Book>
-<Book Series="Wolverine &#38; Doop" Number="2" Volume="2003" Year="2003">
+<Book Series="Wolverine &amp; Doop" Number="2" Volume="2003" Year="2003">
 <Database Name="cv" Series="18514" Issue="108779" />
 </Book>
 <Book Series="Thunderbolts" Number="63" Volume="1997" Year="2002">
